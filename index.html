@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Rating Prediction | ML Dashboard</title>
+    <meta name="description" content="Interactive dashboard for IMDb Indian Movie Rating Prediction using Machine Learning models including Gradient Boosting, Random Forest, and Regression techniques.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ─── Background Effects ─── -->
+<div class="bg-effects">
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+    <div class="bg-grid"></div>
+</div>
+
+<!-- ─── Header ─── -->
+<header id="main-header">
+    <div class="header-content">
+        <div class="logo-section">
+            <div class="logo-icon">
+                <svg viewBox="0 0 40 40" fill="none">
+                    <rect x="2" y="2" width="36" height="36" rx="8" stroke="url(#logoGrad)" stroke-width="2.5"/>
+                    <path d="M12 14h16M12 20h16M12 26h10" stroke="url(#logoGrad)" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="28" cy="28" r="6" fill="url(#logoGrad)" opacity="0.3"/>
+                    <path d="M26 28l2 2 4-4" stroke="url(#logoGrad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40">
+                            <stop stop-color="#f59e0b"/>
+                            <stop offset="1" stop-color="#ef4444"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <div>
+                <h1>Movie Rating Predictor</h1>
+                <p class="subtitle">IMDb Indian Movies — Machine Learning Analysis</p>
+            </div>
+        </div>
+        <nav id="main-nav">
+            <button class="nav-btn active" data-section="overview" id="nav-overview">Overview</button>
+            <button class="nav-btn" data-section="models" id="nav-models">Models</button>
+            <button class="nav-btn" data-section="analysis" id="nav-analysis">Analysis</button>
+            <button class="nav-btn" data-section="insights" id="nav-insights">Insights</button>
+        </nav>
+    </div>
+</header>
+
+<!-- ─── Main Content ─── -->
+<main id="main-content">
+
+    <!-- ════ OVERVIEW SECTION ════ -->
+    <section id="section-overview" class="section active">
+        <!-- KPI Cards -->
+        <div class="kpi-grid" id="kpi-grid">
+            <div class="kpi-card" id="kpi-movies">
+                <div class="kpi-icon movies-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="2"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 7h5M17 17h5"/></svg>
+                </div>
+                <div class="kpi-info">
+                    <span class="kpi-value" id="kpi-total-movies">—</span>
+                    <span class="kpi-label">Total Movies</span>
+                </div>
+            </div>
+            <div class="kpi-card" id="kpi-rating">
+                <div class="kpi-icon rating-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/></svg>
+                </div>
+                <div class="kpi-info">
+                    <span class="kpi-value" id="kpi-avg-rating">—</span>
+                    <span class="kpi-label">Average Rating</span>
+                </div>
+            </div>
+            <div class="kpi-card" id="kpi-model">
+                <div class="kpi-icon model-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </div>
+                <div class="kpi-info">
+                    <span class="kpi-value" id="kpi-best-model">—</span>
+                    <span class="kpi-label">Best Model</span>
+                </div>
+            </div>
+            <div class="kpi-card" id="kpi-r2">
+                <div class="kpi-icon r2-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                </div>
+                <div class="kpi-info">
+                    <span class="kpi-value" id="kpi-r2-value">—</span>
+                    <span class="kpi-label">R² Score</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row: Rating Distribution + Genre Avg -->
+        <div class="chart-row two-col">
+            <div class="chart-card" id="card-rating-dist">
+                <div class="chart-header">
+                    <h3>Rating Distribution</h3>
+                    <span class="chart-badge">Histogram</span>
+                </div>
+                <div class="chart-body">
+                    <canvas id="chart-rating-dist"></canvas>
+                </div>
+            </div>
+            <div class="chart-card" id="card-genre-rating">
+                <div class="chart-header">
+                    <h3>Average Rating by Genre</h3>
+                    <span class="chart-badge">Bar Chart</span>
+                </div>
+                <div class="chart-body">
+                    <canvas id="chart-genre-rating"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row: Year Trend -->
+        <div class="chart-row one-col">
+            <div class="chart-card" id="card-year-trend">
+                <div class="chart-header">
+                    <h3>Average Rating Over the Years</h3>
+                    <span class="chart-badge">Trend Line</span>
+                </div>
+                <div class="chart-body chart-body-wide">
+                    <canvas id="chart-year-trend"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════ MODELS SECTION ════ -->
+    <section id="section-models" class="section">
+        <!-- Model Comparison Table -->
+        <div class="chart-card" id="card-model-table">
+            <div class="chart-header">
+                <h3>Model Performance Comparison</h3>
+                <span class="chart-badge">Evaluation Metrics</span>
+            </div>
+            <div class="table-wrapper">
+                <table id="model-table">
+                    <thead>
+                        <tr>
+                            <th>Model</th>
+                            <th>MAE</th>
+                            <th>RMSE</th>
+                            <th>R²</th>
+                            <th>CV R² Mean</th>
+                            <th>CV R² Std</th>
+                            <th>Performance</th>
+                        </tr>
+                    </thead>
+                    <tbody id="model-table-body"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Row: Model Bar Chart + Feature Importance -->
+        <div class="chart-row two-col">
+            <div class="chart-card" id="card-model-bar">
+                <div class="chart-header">
+                    <h3>R² Score Comparison</h3>
+                    <span class="chart-badge">Bar Chart</span>
+                </div>
+                <div class="chart-body">
+                    <canvas id="chart-model-bar"></canvas>
+                </div>
+            </div>
+            <div class="chart-card" id="card-feat-imp">
+                <div class="chart-header">
+                    <h3>Top Feature Importances</h3>
+                    <span class="chart-badge">Gradient Boosting</span>
+                </div>
+                <div class="chart-body">
+                    <canvas id="chart-feat-imp"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row: Actual vs Predicted + Residuals -->
+        <div class="chart-row two-col">
+            <div class="chart-card" id="card-actual-pred">
+                <div class="chart-header">
+                    <h3>Actual vs Predicted Ratings</h3>
+                    <span class="chart-badge">Scatter Plot</span>
+                </div>
+                <div class="chart-body">
+                    <canvas id="chart-actual-pred"></canvas>
+                </div>
+            </div>
+            <div class="chart-card" id="card-residuals">
+                <div class="chart-header">
+                    <h3>Residual Analysis</h3>
+                    <span class="chart-badge">Scatter Plot</span>
+                </div>
+                <div class="chart-body">
+                    <canvas id="chart-residuals"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════ ANALYSIS SECTION ════ -->
+    <section id="section-analysis" class="section">
+        <!-- Row: Duration vs Rating + Votes vs Rating -->
+        <div class="chart-row two-col">
+            <div class="chart-card" id="card-duration">
+                <div class="chart-header">
+                    <h3>Duration vs Rating</h3>
+                    <span class="chart-badge">Scatter</span>
+                </div>
+                <div class="chart-body">
+                    <canvas id="chart-duration"></canvas>
+                </div>
+            </div>
+            <div class="chart-card" id="card-votes">
+                <div class="chart-header">
+                    <h3>Votes vs Rating</h3>
+                    <span class="chart-badge">Scatter (Log)</span>
+                </div>
+                <div class="chart-body">
+                    <canvas id="chart-votes"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Row: Genre Movie Counts -->
+        <div class="chart-row one-col">
+            <div class="chart-card" id="card-genre-counts">
+                <div class="chart-header">
+                    <h3>Movies per Genre</h3>
+                    <span class="chart-badge">Horizontal Bar</span>
+                </div>
+                <div class="chart-body chart-body-tall">
+                    <canvas id="chart-genre-counts"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ════ INSIGHTS SECTION ════ -->
+    <section id="section-insights" class="section">
+        <!-- Row: Top Directors + Top Actors -->
+        <div class="chart-row two-col">
+            <div class="chart-card" id="card-directors">
+                <div class="chart-header">
+                    <h3>Top Rated Directors</h3>
+                    <span class="chart-badge">Min 3 Movies</span>
+                </div>
+                <div class="leaderboard-wrapper">
+                    <div class="leaderboard" id="leaderboard-directors"></div>
+                </div>
+            </div>
+            <div class="chart-card" id="card-actors">
+                <div class="chart-header">
+                    <h3>Top Rated Lead Actors</h3>
+                    <span class="chart-badge">Min 5 Movies</span>
+                </div>
+                <div class="leaderboard-wrapper">
+                    <div class="leaderboard" id="leaderboard-actors"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Key Findings -->
+        <div class="chart-card" id="card-findings">
+            <div class="chart-header">
+                <h3>Key Findings & Methodology</h3>
+                <span class="chart-badge">Summary</span>
+            </div>
+            <div class="findings-grid" id="findings-grid"></div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ─── Footer ─── -->
+<footer id="main-footer">
+    <p>Movie Rating Prediction — Machine Learning Dashboard &bull; Built with Gradient Boosting, Random Forest & Regression Models</p>
+</footer>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,6703 @@
+{
+  "model_comparison": {
+    "Linear Regression": {
+      "MAE": 0.4911,
+      "RMSE": 0.6621,
+      "R2": 0.7642,
+      "CV_R2_Mean": 0.7623,
+      "CV_R2_Std": 0.0103
+    },
+    "Ridge Regression": {
+      "MAE": 0.4911,
+      "RMSE": 0.6621,
+      "R2": 0.7642,
+      "CV_R2_Mean": 0.7623,
+      "CV_R2_Std": 0.0103
+    },
+    "Lasso Regression": {
+      "MAE": 0.4876,
+      "RMSE": 0.6612,
+      "R2": 0.7648,
+      "CV_R2_Mean": 0.7621,
+      "CV_R2_Std": 0.0102
+    },
+    "Random Forest": {
+      "MAE": 0.3728,
+      "RMSE": 0.582,
+      "R2": 0.8178,
+      "CV_R2_Mean": 0.8146,
+      "CV_R2_Std": 0.0128
+    },
+    "Gradient Boosting": {
+      "MAE": 0.382,
+      "RMSE": 0.5719,
+      "R2": 0.8241,
+      "CV_R2_Mean": 0.8264,
+      "CV_R2_Std": 0.0073
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "director_mean_rating",
+      "importance": 0.572823
+    },
+    {
+      "feature": "Actor 3_mean_rating",
+      "importance": 0.106132
+    },
+    {
+      "feature": "Actor 2_mean_rating",
+      "importance": 0.096136
+    },
+    {
+      "feature": "Actor 1_mean_rating",
+      "importance": 0.094588
+    },
+    {
+      "feature": "log_votes",
+      "importance": 0.022265
+    },
+    {
+      "feature": "Votes",
+      "importance": 0.021231
+    },
+    {
+      "feature": "Year",
+      "importance": 0.016824
+    },
+    {
+      "feature": "director_freq",
+      "importance": 0.015181
+    },
+    {
+      "feature": "Actor 3_freq",
+      "importance": 0.014663
+    },
+    {
+      "feature": "Actor 2_freq",
+      "importance": 0.012678
+    },
+    {
+      "feature": "Actor 1_freq",
+      "importance": 0.01086
+    },
+    {
+      "feature": "Duration",
+      "importance": 0.004989
+    },
+    {
+      "feature": "Decade",
+      "importance": 0.001415
+    },
+    {
+      "feature": "genre_Action",
+      "importance": 0.001098
+    },
+    {
+      "feature": "genre_Adventure",
+      "importance": 0.000969
+    },
+    {
+      "feature": "num_genres",
+      "importance": 0.000878
+    },
+    {
+      "feature": "genre_Romance",
+      "importance": 0.00078
+    },
+    {
+      "feature": "genre_Musical",
+      "importance": 0.000647
+    },
+    {
+      "feature": "genre_Crime",
+      "importance": 0.000638
+    },
+    {
+      "feature": "genre_Drama",
+      "importance": 0.00063
+    }
+  ],
+  "actual_vs_predicted": [
+    {
+      "actual": 5.8,
+      "predicted": 5.72
+    },
+    {
+      "actual": 7.2,
+      "predicted": 7.14
+    },
+    {
+      "actual": 5.0,
+      "predicted": 4.91
+    },
+    {
+      "actual": 6.6,
+      "predicted": 6.78
+    },
+    {
+      "actual": 6.3,
+      "predicted": 6.77
+    },
+    {
+      "actual": 6.2,
+      "predicted": 6.35
+    },
+    {
+      "actual": 8.6,
+      "predicted": 8.62
+    },
+    {
+      "actual": 6.3,
+      "predicted": 5.02
+    },
+    {
+      "actual": 5.0,
+      "predicted": 5.41
+    },
+    {
+      "actual": 7.7,
+      "predicted": 7.03
+    },
+    {
+      "actual": 7.4,
+      "predicted": 7.18
+    },
+    {
+      "actual": 7.0,
+      "predicted": 6.87
+    },
+    {
+      "actual": 5.2,
+      "predicted": 5.33
+    },
+    {
+      "actual": 5.0,
+      "predicted": 5.52
+    },
+    {
+      "actual": 2.6,
+      "predicted": 3.83
+    },
+    {
+      "actual": 8.2,
+      "predicted": 7.72
+    },
+    {
+      "actual": 4.2,
+      "predicted": 4.18
+    },
+    {
+      "actual": 7.1,
+      "predicted": 7.22
+    },
+    {
+      "actual": 4.2,
+      "predicted": 4.66
+    },
+    {
+      "actual": 6.2,
+      "predicted": 6.18
+    },
+    {
+      "actual": 4.2,
+      "predicted": 4.27
+    },
+    {
+      "actual": 2.0,
+      "predicted": 1.46
+    },
+    {
+      "actual": 7.2,
+      "predicted": 6.7
+    },
+    {
+      "actual": 7.8,
+      "predicted": 7.89
+    },
+    {
+      "actual": 7.8,
+      "predicted": 7.83
+    },
+    {
+      "actual": 6.8,
+      "predicted": 6.47
+    },
+    {
+      "actual": 6.1,
+      "predicted": 6.06
+    },
+    {
+      "actual": 4.7,
+      "predicted": 4.86
+    },
+    {
+      "actual": 4.7,
+      "predicted": 5.21
+    },
+    {
+      "actual": 7.4,
+      "predicted": 7.28
+    },
+    {
+      "actual": 4.3,
+      "predicted": 4.34
+    },
+    {
+      "actual": 4.9,
+      "predicted": 5.67
+    },
+    {
+      "actual": 6.7,
+      "predicted": 6.52
+    },
+    {
+      "actual": 3.9,
+      "predicted": 5.01
+    },
+    {
+      "actual": 6.2,
+      "predicted": 6.81
+    },
+    {
+      "actual": 6.0,
+      "predicted": 6.22
+    },
+    {
+      "actual": 6.6,
+      "predicted": 6.34
+    },
+    {
+      "actual": 6.5,
+      "predicted": 6.95
+    },
+    {
+      "actual": 7.9,
+      "predicted": 8.16
+    },
+    {
+      "actual": 7.2,
+      "predicted": 6.1
+    },
+    {
+      "actual": 3.7,
+      "predicted": 4.73
+    },
+    {
+      "actual": 5.4,
+      "predicted": 5.58
+    },
+    {
+      "actual": 7.1,
+      "predicted": 6.79
+    },
+    {
+      "actual": 7.5,
+      "predicted": 7.1
+    },
+    {
+      "actual": 6.8,
+      "predicted": 5.79
+    },
+    {
+      "actual": 7.4,
+      "predicted": 7.14
+    },
+    {
+      "actual": 6.1,
+      "predicted": 6.18
+    },
+    {
+      "actual": 3.0,
+      "predicted": 3.83
+    },
+    {
+      "actual": 5.0,
+      "predicted": 5.69
+    },
+    {
+      "actual": 2.8,
+      "predicted": 5.58
+    },
+    {
+      "actual": 6.9,
+      "predicted": 5.61
+    },
+    {
+      "actual": 7.2,
+      "predicted": 7.2
+    },
+    {
+      "actual": 6.1,
+      "predicted": 6.09
+    },
+    {
+      "actual": 5.1,
+      "predicted": 5.69
+    },
+    {
+      "actual": 5.4,
+      "predicted": 5.42
+    },
+    {
+      "actual": 3.6,
+      "predicted": 3.4
+    },
+    {
+      "actual": 8.1,
+      "predicted": 7.65
+    },
+    {
+      "actual": 6.6,
+      "predicted": 6.62
+    },
+    {
+      "actual": 3.6,
+      "predicted": 3.54
+    },
+    {
+      "actual": 6.4,
+      "predicted": 5.53
+    },
+    {
+      "actual": 5.3,
+      "predicted": 5.94
+    },
+    {
+      "actual": 6.1,
+      "predicted": 5.84
+    },
+    {
+      "actual": 7.9,
+      "predicted": 7.69
+    },
+    {
+      "actual": 5.8,
+      "predicted": 5.77
+    },
+    {
+      "actual": 5.1,
+      "predicted": 4.53
+    },
+    {
+      "actual": 6.8,
+      "predicted": 6.81
+    },
+    {
+      "actual": 6.5,
+      "predicted": 6.37
+    },
+    {
+      "actual": 7.1,
+      "predicted": 7.09
+    },
+    {
+      "actual": 6.2,
+      "predicted": 6.36
+    },
+    {
+      "actual": 6.9,
+      "predicted": 6.64
+    },
+    {
+      "actual": 4.8,
+      "predicted": 5.62
+    },
+    {
+      "actual": 2.7,
+      "predicted": 3.63
+    },
+    {
+      "actual": 6.0,
+      "predicted": 4.81
+    },
+    {
+      "actual": 4.9,
+      "predicted": 5.05
+    },
+    {
+      "actual": 5.9,
+      "predicted": 4.98
+    },
+    {
+      "actual": 7.6,
+      "predicted": 7.77
+    },
+    {
+      "actual": 6.3,
+      "predicted": 6.23
+    },
+    {
+      "actual": 6.5,
+      "predicted": 6.75
+    },
+    {
+      "actual": 6.3,
+      "predicted": 6.19
+    },
+    {
+      "actual": 6.9,
+      "predicted": 5.8
+    },
+    {
+      "actual": 5.7,
+      "predicted": 5.42
+    },
+    {
+      "actual": 3.7,
+      "predicted": 3.94
+    },
+    {
+      "actual": 2.7,
+      "predicted": 2.77
+    },
+    {
+      "actual": 9.0,
+      "predicted": 9.15
+    },
+    {
+      "actual": 6.4,
+      "predicted": 7.13
+    },
+    {
+      "actual": 7.6,
+      "predicted": 7.63
+    },
+    {
+      "actual": 5.1,
+      "predicted": 4.91
+    },
+    {
+      "actual": 7.8,
+      "predicted": 7.43
+    },
+    {
+      "actual": 4.1,
+      "predicted": 3.83
+    },
+    {
+      "actual": 5.6,
+      "predicted": 5.27
+    },
+    {
+      "actual": 4.0,
+      "predicted": 3.87
+    },
+    {
+      "actual": 7.7,
+      "predicted": 7.4
+    },
+    {
+      "actual": 6.9,
+      "predicted": 6.89
+    },
+    {
+      "actual": 4.8,
+      "predicted": 4.65
+    },
+    {
+      "actual": 7.1,
+      "predicted": 6.47
+    },
+    {
+      "actual": 4.8,
+      "predicted": 5.45
+    },
+    {
+      "actual": 5.7,
+      "predicted": 5.43
+    },
+    {
+      "actual": 6.9,
+      "predicted": 6.89
+    },
+    {
+      "actual": 5.1,
+      "predicted": 4.49
+    },
+    {
+      "actual": 5.9,
+      "predicted": 6.08
+    },
+    {
+      "actual": 5.2,
+      "predicted": 5.3
+    },
+    {
+      "actual": 5.5,
+      "predicted": 5.57
+    },
+    {
+      "actual": 6.9,
+      "predicted": 7.29
+    },
+    {
+      "actual": 7.2,
+      "predicted": 6.89
+    },
+    {
+      "actual": 4.9,
+      "predicted": 6.15
+    },
+    {
+      "actual": 5.3,
+      "predicted": 4.96
+    },
+    {
+      "actual": 6.3,
+      "predicted": 5.06
+    },
+    {
+      "actual": 5.6,
+      "predicted": 5.55
+    },
+    {
+      "actual": 6.3,
+      "predicted": 6.21
+    },
+    {
+      "actual": 6.4,
+      "predicted": 6.71
+    },
+    {
+      "actual": 5.1,
+      "predicted": 5.1
+    },
+    {
+      "actual": 5.2,
+      "predicted": 5.09
+    },
+    {
+      "actual": 3.4,
+      "predicted": 4.9
+    },
+    {
+      "actual": 5.8,
+      "predicted": 5.96
+    },
+    {
+      "actual": 8.2,
+      "predicted": 8.1
+    },
+    {
+      "actual": 7.7,
+      "predicted": 7.42
+    },
+    {
+      "actual": 7.2,
+      "predicted": 6.82
+    },
+    {
+      "actual": 4.0,
+      "predicted": 3.88
+    },
+    {
+      "actual": 4.5,
+      "predicted": 5.08
+    },
+    {
+      "actual": 4.3,
+      "predicted": 4.24
+    },
+    {
+      "actual": 7.7,
+      "predicted": 7.08
+    },
+    {
+      "actual": 5.1,
+      "predicted": 5.61
+    },
+    {
+      "actual": 5.8,
+      "predicted": 5.37
+    },
+    {
+      "actual": 5.5,
+      "predicted": 5.39
+    },
+    {
+      "actual": 6.7,
+      "predicted": 6.7
+    },
+    {
+      "actual": 5.5,
+      "predicted": 5.0
+    },
+    {
+      "actual": 8.2,
+      "predicted": 7.95
+    },
+    {
+      "actual": 5.8,
+      "predicted": 5.45
+    },
+    {
+      "actual": 5.8,
+      "predicted": 5.84
+    },
+    {
+      "actual": 6.5,
+      "predicted": 5.87
+    },
+    {
+      "actual": 6.3,
+      "predicted": 6.18
+    },
+    {
+      "actual": 6.0,
+      "predicted": 6.58
+    },
+    {
+      "actual": 6.5,
+      "predicted": 4.58
+    },
+    {
+      "actual": 7.5,
+      "predicted": 7.41
+    },
+    {
+      "actual": 6.8,
+      "predicted": 6.78
+    },
+    {
+      "actual": 4.4,
+      "predicted": 5.39
+    },
+    {
+      "actual": 6.6,
+      "predicted": 6.5
+    },
+    {
+      "actual": 6.1,
+      "predicted": 6.08
+    },
+    {
+      "actual": 3.0,
+      "predicted": 3.09
+    },
+    {
+      "actual": 6.8,
+      "predicted": 6.94
+    },
+    {
+      "actual": 6.0,
+      "predicted": 5.55
+    },
+    {
+      "actual": 3.9,
+      "predicted": 3.78
+    },
+    {
+      "actual": 6.4,
+      "predicted": 6.03
+    },
+    {
+      "actual": 6.4,
+      "predicted": 6.52
+    },
+    {
+      "actual": 5.6,
+      "predicted": 5.55
+    },
+    {
+      "actual": 5.4,
+      "predicted": 5.44
+    },
+    {
+      "actual": 4.9,
+      "predicted": 4.49
+    },
+    {
+      "actual": 6.6,
+      "predicted": 6.42
+    },
+    {
+      "actual": 6.1,
+      "predicted": 5.91
+    },
+    {
+      "actual": 5.4,
+      "predicted": 5.26
+    },
+    {
+      "actual": 6.1,
+      "predicted": 6.19
+    },
+    {
+      "actual": 7.4,
+      "predicted": 6.82
+    },
+    {
+      "actual": 6.3,
+      "predicted": 5.98
+    },
+    {
+      "actual": 6.9,
+      "predicted": 6.59
+    },
+    {
+      "actual": 6.7,
+      "predicted": 6.75
+    },
+    {
+      "actual": 6.9,
+      "predicted": 6.87
+    },
+    {
+      "actual": 7.2,
+      "predicted": 6.62
+    },
+    {
+      "actual": 3.1,
+      "predicted": 3.4
+    },
+    {
+      "actual": 6.0,
+      "predicted": 5.9
+    },
+    {
+      "actual": 6.0,
+      "predicted": 6.59
+    },
+    {
+      "actual": 4.6,
+      "predicted": 6.27
+    },
+    {
+      "actual": 8.2,
+      "predicted": 7.35
+    },
+    {
+      "actual": 7.1,
+      "predicted": 6.63
+    },
+    {
+      "actual": 4.4,
+      "predicted": 4.44
+    },
+    {
+      "actual": 5.1,
+      "predicted": 4.89
+    },
+    {
+      "actual": 6.5,
+      "predicted": 6.45
+    },
+    {
+      "actual": 4.6,
+      "predicted": 4.52
+    },
+    {
+      "actual": 7.3,
+      "predicted": 7.13
+    },
+    {
+      "actual": 5.7,
+      "predicted": 6.04
+    },
+    {
+      "actual": 6.8,
+      "predicted": 6.79
+    },
+    {
+      "actual": 6.8,
+      "predicted": 6.71
+    },
+    {
+      "actual": 5.7,
+      "predicted": 5.72
+    },
+    {
+      "actual": 6.8,
+      "predicted": 6.88
+    },
+    {
+      "actual": 5.2,
+      "predicted": 5.04
+    },
+    {
+      "actual": 6.8,
+      "predicted": 7.07
+    },
+    {
+      "actual": 7.5,
+      "predicted": 7.11
+    },
+    {
+      "actual": 5.0,
+      "predicted": 5.58
+    },
+    {
+      "actual": 6.7,
+      "predicted": 6.66
+    },
+    {
+      "actual": 5.1,
+      "predicted": 5.17
+    },
+    {
+      "actual": 7.5,
+      "predicted": 7.61
+    },
+    {
+      "actual": 4.4,
+      "predicted": 4.72
+    },
+    {
+      "actual": 6.6,
+      "predicted": 5.97
+    },
+    {
+      "actual": 4.3,
+      "predicted": 4.06
+    },
+    {
+      "actual": 6.8,
+      "predicted": 6.45
+    },
+    {
+      "actual": 6.2,
+      "predicted": 6.22
+    },
+    {
+      "actual": 5.8,
+      "predicted": 6.04
+    },
+    {
+      "actual": 7.2,
+      "predicted": 7.37
+    },
+    {
+      "actual": 5.8,
+      "predicted": 5.83
+    },
+    {
+      "actual": 7.6,
+      "predicted": 7.64
+    },
+    {
+      "actual": 4.9,
+      "predicted": 4.74
+    },
+    {
+      "actual": 6.7,
+      "predicted": 6.52
+    },
+    {
+      "actual": 6.5,
+      "predicted": 6.3
+    },
+    {
+      "actual": 6.2,
+      "predicted": 5.42
+    },
+    {
+      "actual": 7.0,
+      "predicted": 6.73
+    },
+    {
+      "actual": 7.7,
+      "predicted": 7.21
+    },
+    {
+      "actual": 5.0,
+      "predicted": 4.97
+    },
+    {
+      "actual": 5.6,
+      "predicted": 5.53
+    },
+    {
+      "actual": 4.6,
+      "predicted": 4.63
+    },
+    {
+      "actual": 5.4,
+      "predicted": 5.65
+    },
+    {
+      "actual": 7.4,
+      "predicted": 7.21
+    }
+  ],
+  "rating_distribution": [
+    {
+      "bin_start": 1.1,
+      "bin_end": 1.55,
+      "count": 2
+    },
+    {
+      "bin_start": 1.55,
+      "bin_end": 1.99,
+      "count": 18
+    },
+    {
+      "bin_start": 1.99,
+      "bin_end": 2.44,
+      "count": 47
+    },
+    {
+      "bin_start": 2.44,
+      "bin_end": 2.88,
+      "count": 112
+    },
+    {
+      "bin_start": 2.88,
+      "bin_end": 3.33,
+      "count": 221
+    },
+    {
+      "bin_start": 3.33,
+      "bin_end": 3.77,
+      "count": 272
+    },
+    {
+      "bin_start": 3.77,
+      "bin_end": 4.21,
+      "count": 449
+    },
+    {
+      "bin_start": 4.21,
+      "bin_end": 4.66,
+      "count": 498
+    },
+    {
+      "bin_start": 4.66,
+      "bin_end": 5.11,
+      "count": 752
+    },
+    {
+      "bin_start": 5.11,
+      "bin_end": 5.55,
+      "count": 687
+    },
+    {
+      "bin_start": 5.55,
+      "bin_end": 6.0,
+      "count": 778
+    },
+    {
+      "bin_start": 6.0,
+      "bin_end": 6.44,
+      "count": 1140
+    },
+    {
+      "bin_start": 6.44,
+      "bin_end": 6.88,
+      "count": 984
+    },
+    {
+      "bin_start": 6.88,
+      "bin_end": 7.33,
+      "count": 970
+    },
+    {
+      "bin_start": 7.33,
+      "bin_end": 7.78,
+      "count": 475
+    },
+    {
+      "bin_start": 7.78,
+      "bin_end": 8.22,
+      "count": 342
+    },
+    {
+      "bin_start": 8.22,
+      "bin_end": 8.67,
+      "count": 96
+    },
+    {
+      "bin_start": 8.67,
+      "bin_end": 9.11,
+      "count": 57
+    },
+    {
+      "bin_start": 9.11,
+      "bin_end": 9.55,
+      "count": 16
+    },
+    {
+      "bin_start": 9.55,
+      "bin_end": 10.0,
+      "count": 3
+    }
+  ],
+  "genre_avg_rating": [
+    {
+      "genre": "Documentary",
+      "avg_rating": 7.61,
+      "count": 143
+    },
+    {
+      "genre": "News",
+      "avg_rating": 7.25,
+      "count": 2
+    },
+    {
+      "genre": "Biography",
+      "avg_rating": 6.82,
+      "count": 142
+    },
+    {
+      "genre": "History",
+      "avg_rating": 6.8,
+      "count": 128
+    },
+    {
+      "genre": "Sport",
+      "avg_rating": 6.49,
+      "count": 51
+    },
+    {
+      "genre": "Family",
+      "avg_rating": 6.2,
+      "count": 663
+    },
+    {
+      "genre": "Musical",
+      "avg_rating": 6.16,
+      "count": 498
+    },
+    {
+      "genre": "Music",
+      "avg_rating": 6.14,
+      "count": 61
+    },
+    {
+      "genre": "War",
+      "avg_rating": 6.04,
+      "count": 34
+    },
+    {
+      "genre": "Drama",
+      "avg_rating": 6.0,
+      "count": 4924
+    },
+    {
+      "genre": "Animation",
+      "avg_rating": 5.96,
+      "count": 73
+    },
+    {
+      "genre": "Adventure",
+      "avg_rating": 5.82,
+      "count": 386
+    },
+    {
+      "genre": "Fantasy",
+      "avg_rating": 5.82,
+      "count": 205
+    },
+    {
+      "genre": "Mystery",
+      "avg_rating": 5.8,
+      "count": 370
+    },
+    {
+      "genre": "Romance",
+      "avg_rating": 5.75,
+      "count": 1781
+    },
+    {
+      "genre": "Comedy",
+      "avg_rating": 5.74,
+      "count": 1609
+    },
+    {
+      "genre": "Crime",
+      "avg_rating": 5.73,
+      "count": 1111
+    },
+    {
+      "genre": "Western",
+      "avg_rating": 5.57,
+      "count": 3
+    },
+    {
+      "genre": "Thriller",
+      "avg_rating": 5.54,
+      "count": 876
+    },
+    {
+      "genre": "Action",
+      "avg_rating": 5.43,
+      "count": 2358
+    },
+    {
+      "genre": "Sci-Fi",
+      "avg_rating": 5.27,
+      "count": 37
+    },
+    {
+      "genre": "Horror",
+      "avg_rating": 4.79,
+      "count": 280
+    }
+  ],
+  "year_avg_rating": [
+    {
+      "year": 1932,
+      "avg_rating": 5.1,
+      "count": 6
+    },
+    {
+      "year": 1933,
+      "avg_rating": 5.74,
+      "count": 5
+    },
+    {
+      "year": 1934,
+      "avg_rating": 6.04,
+      "count": 5
+    },
+    {
+      "year": 1935,
+      "avg_rating": 5.62,
+      "count": 15
+    },
+    {
+      "year": 1936,
+      "avg_rating": 5.67,
+      "count": 10
+    },
+    {
+      "year": 1937,
+      "avg_rating": 6.12,
+      "count": 8
+    },
+    {
+      "year": 1938,
+      "avg_rating": 6.59,
+      "count": 9
+    },
+    {
+      "year": 1939,
+      "avg_rating": 5.44,
+      "count": 5
+    },
+    {
+      "year": 1940,
+      "avg_rating": 6.95,
+      "count": 11
+    },
+    {
+      "year": 1941,
+      "avg_rating": 6.54,
+      "count": 9
+    },
+    {
+      "year": 1942,
+      "avg_rating": 6.51,
+      "count": 8
+    },
+    {
+      "year": 1943,
+      "avg_rating": 6.08,
+      "count": 20
+    },
+    {
+      "year": 1944,
+      "avg_rating": 6.13,
+      "count": 12
+    },
+    {
+      "year": 1945,
+      "avg_rating": 5.66,
+      "count": 12
+    },
+    {
+      "year": 1946,
+      "avg_rating": 6.53,
+      "count": 15
+    },
+    {
+      "year": 1947,
+      "avg_rating": 6.53,
+      "count": 19
+    },
+    {
+      "year": 1948,
+      "avg_rating": 7.07,
+      "count": 19
+    },
+    {
+      "year": 1949,
+      "avg_rating": 6.62,
+      "count": 26
+    },
+    {
+      "year": 1950,
+      "avg_rating": 7.06,
+      "count": 31
+    },
+    {
+      "year": 1951,
+      "avg_rating": 6.71,
+      "count": 32
+    },
+    {
+      "year": 1952,
+      "avg_rating": 6.85,
+      "count": 27
+    },
+    {
+      "year": 1953,
+      "avg_rating": 6.82,
+      "count": 29
+    },
+    {
+      "year": 1954,
+      "avg_rating": 6.42,
+      "count": 38
+    },
+    {
+      "year": 1955,
+      "avg_rating": 6.79,
+      "count": 38
+    },
+    {
+      "year": 1956,
+      "avg_rating": 6.36,
+      "count": 42
+    },
+    {
+      "year": 1957,
+      "avg_rating": 6.76,
+      "count": 52
+    },
+    {
+      "year": 1958,
+      "avg_rating": 6.42,
+      "count": 49
+    },
+    {
+      "year": 1959,
+      "avg_rating": 6.42,
+      "count": 47
+    },
+    {
+      "year": 1960,
+      "avg_rating": 6.46,
+      "count": 52
+    },
+    {
+      "year": 1961,
+      "avg_rating": 6.38,
+      "count": 51
+    },
+    {
+      "year": 1962,
+      "avg_rating": 6.33,
+      "count": 48
+    },
+    {
+      "year": 1963,
+      "avg_rating": 6.32,
+      "count": 48
+    },
+    {
+      "year": 1964,
+      "avg_rating": 6.41,
+      "count": 59
+    },
+    {
+      "year": 1965,
+      "avg_rating": 6.58,
+      "count": 53
+    },
+    {
+      "year": 1966,
+      "avg_rating": 6.46,
+      "count": 63
+    },
+    {
+      "year": 1967,
+      "avg_rating": 6.56,
+      "count": 53
+    },
+    {
+      "year": 1968,
+      "avg_rating": 6.51,
+      "count": 60
+    },
+    {
+      "year": 1969,
+      "avg_rating": 6.35,
+      "count": 64
+    },
+    {
+      "year": 1970,
+      "avg_rating": 6.42,
+      "count": 69
+    },
+    {
+      "year": 1971,
+      "avg_rating": 6.42,
+      "count": 82
+    },
+    {
+      "year": 1972,
+      "avg_rating": 6.22,
+      "count": 89
+    },
+    {
+      "year": 1973,
+      "avg_rating": 6.28,
+      "count": 81
+    },
+    {
+      "year": 1974,
+      "avg_rating": 6.57,
+      "count": 87
+    },
+    {
+      "year": 1975,
+      "avg_rating": 6.4,
+      "count": 80
+    },
+    {
+      "year": 1976,
+      "avg_rating": 6.45,
+      "count": 65
+    },
+    {
+      "year": 1977,
+      "avg_rating": 6.23,
+      "count": 98
+    },
+    {
+      "year": 1978,
+      "avg_rating": 6.35,
+      "count": 82
+    },
+    {
+      "year": 1979,
+      "avg_rating": 6.32,
+      "count": 93
+    },
+    {
+      "year": 1980,
+      "avg_rating": 6.06,
+      "count": 100
+    },
+    {
+      "year": 1981,
+      "avg_rating": 6.25,
+      "count": 105
+    },
+    {
+      "year": 1982,
+      "avg_rating": 6.08,
+      "count": 119
+    },
+    {
+      "year": 1983,
+      "avg_rating": 6.21,
+      "count": 95
+    },
+    {
+      "year": 1984,
+      "avg_rating": 5.97,
+      "count": 117
+    },
+    {
+      "year": 1985,
+      "avg_rating": 6.03,
+      "count": 129
+    },
+    {
+      "year": 1986,
+      "avg_rating": 5.89,
+      "count": 121
+    },
+    {
+      "year": 1987,
+      "avg_rating": 5.67,
+      "count": 94
+    },
+    {
+      "year": 1988,
+      "avg_rating": 5.57,
+      "count": 111
+    },
+    {
+      "year": 1989,
+      "avg_rating": 5.35,
+      "count": 143
+    },
+    {
+      "year": 1990,
+      "avg_rating": 5.22,
+      "count": 112
+    },
+    {
+      "year": 1991,
+      "avg_rating": 5.16,
+      "count": 139
+    },
+    {
+      "year": 1992,
+      "avg_rating": 5.52,
+      "count": 125
+    },
+    {
+      "year": 1993,
+      "avg_rating": 5.34,
+      "count": 125
+    },
+    {
+      "year": 1994,
+      "avg_rating": 5.24,
+      "count": 120
+    },
+    {
+      "year": 1995,
+      "avg_rating": 5.05,
+      "count": 96
+    },
+    {
+      "year": 1996,
+      "avg_rating": 5.34,
+      "count": 103
+    },
+    {
+      "year": 1997,
+      "avg_rating": 5.38,
+      "count": 102
+    },
+    {
+      "year": 1998,
+      "avg_rating": 5.21,
+      "count": 108
+    },
+    {
+      "year": 1999,
+      "avg_rating": 5.38,
+      "count": 102
+    },
+    {
+      "year": 2000,
+      "avg_rating": 5.04,
+      "count": 116
+    },
+    {
+      "year": 2001,
+      "avg_rating": 5.3,
+      "count": 135
+    },
+    {
+      "year": 2002,
+      "avg_rating": 5.11,
+      "count": 133
+    },
+    {
+      "year": 2003,
+      "avg_rating": 5.17,
+      "count": 148
+    },
+    {
+      "year": 2004,
+      "avg_rating": 5.21,
+      "count": 151
+    },
+    {
+      "year": 2005,
+      "avg_rating": 5.28,
+      "count": 185
+    },
+    {
+      "year": 2006,
+      "avg_rating": 5.31,
+      "count": 134
+    },
+    {
+      "year": 2007,
+      "avg_rating": 5.58,
+      "count": 145
+    },
+    {
+      "year": 2008,
+      "avg_rating": 5.31,
+      "count": 141
+    },
+    {
+      "year": 2009,
+      "avg_rating": 5.49,
+      "count": 160
+    },
+    {
+      "year": 2010,
+      "avg_rating": 5.43,
+      "count": 160
+    },
+    {
+      "year": 2011,
+      "avg_rating": 5.52,
+      "count": 158
+    },
+    {
+      "year": 2012,
+      "avg_rating": 5.65,
+      "count": 168
+    },
+    {
+      "year": 2013,
+      "avg_rating": 5.77,
+      "count": 192
+    },
+    {
+      "year": 2014,
+      "avg_rating": 5.63,
+      "count": 187
+    },
+    {
+      "year": 2015,
+      "avg_rating": 5.88,
+      "count": 199
+    },
+    {
+      "year": 2016,
+      "avg_rating": 5.94,
+      "count": 203
+    },
+    {
+      "year": 2017,
+      "avg_rating": 6.04,
+      "count": 236
+    },
+    {
+      "year": 2018,
+      "avg_rating": 6.24,
+      "count": 228
+    },
+    {
+      "year": 2019,
+      "avg_rating": 6.32,
+      "count": 249
+    },
+    {
+      "year": 2020,
+      "avg_rating": 6.28,
+      "count": 167
+    },
+    {
+      "year": 2021,
+      "avg_rating": 6.63,
+      "count": 78
+    }
+  ],
+  "top_directors": [
+    {
+      "director": "Anand Patwardhan",
+      "avg_rating": 8.29,
+      "movies": 8
+    },
+    {
+      "director": "Brahmanand S. Singh",
+      "avg_rating": 8.23,
+      "movies": 3
+    },
+    {
+      "director": "Avinash Kumar Singh",
+      "avg_rating": 8.1,
+      "movies": 3
+    },
+    {
+      "director": "Rajkumar Hirani",
+      "avg_rating": 8.06,
+      "movies": 5
+    },
+    {
+      "director": "Nitesh Tiwari",
+      "avg_rating": 7.97,
+      "movies": 4
+    },
+    {
+      "director": "Jaideep Varma",
+      "avg_rating": 7.97,
+      "movies": 3
+    },
+    {
+      "director": "Shekhar Kapur",
+      "avg_rating": 7.93,
+      "movies": 3
+    },
+    {
+      "director": "Shimit Amin",
+      "avg_rating": 7.83,
+      "movies": 3
+    },
+    {
+      "director": "Aditya Kripalani",
+      "avg_rating": 7.77,
+      "movies": 3
+    },
+    {
+      "director": "Farhan Akhtar",
+      "avg_rating": 7.58,
+      "movies": 4
+    },
+    {
+      "director": "Abhishek Chaubey",
+      "avg_rating": 7.58,
+      "movies": 4
+    },
+    {
+      "director": "Parvati Menon",
+      "avg_rating": 7.57,
+      "movies": 3
+    },
+    {
+      "director": "Ashwiny Iyer Tiwari",
+      "avg_rating": 7.53,
+      "movies": 3
+    },
+    {
+      "director": "Gulzar",
+      "avg_rating": 7.52,
+      "movies": 19
+    },
+    {
+      "director": "Shoojit Sircar",
+      "avg_rating": 7.5,
+      "movies": 7
+    },
+    {
+      "director": "Guru Dutt",
+      "avg_rating": 7.49,
+      "movies": 8
+    },
+    {
+      "director": "Kidar Nath Sharma",
+      "avg_rating": 7.47,
+      "movies": 9
+    },
+    {
+      "director": "Gunjal",
+      "avg_rating": 7.47,
+      "movies": 3
+    },
+    {
+      "director": "Neeraj Pandey",
+      "avg_rating": 7.46,
+      "movies": 5
+    },
+    {
+      "director": "Manibhai Vyas",
+      "avg_rating": 7.4,
+      "movies": 3
+    }
+  ],
+  "top_actors": [
+    {
+      "actor": "Mohan Babu",
+      "avg_rating": 8.2,
+      "movies": 6
+    },
+    {
+      "actor": "N.T. Rama Rao",
+      "avg_rating": 7.61,
+      "movies": 7
+    },
+    {
+      "actor": "Nargis",
+      "avg_rating": 7.34,
+      "movies": 27
+    },
+    {
+      "actor": "Sanjay Mishra",
+      "avg_rating": 7.28,
+      "movies": 8
+    },
+    {
+      "actor": "Pankaj Kapur",
+      "avg_rating": 7.17,
+      "movies": 7
+    },
+    {
+      "actor": "Abhi Bhattacharya",
+      "avg_rating": 7.15,
+      "movies": 10
+    },
+    {
+      "actor": "Irrfan Khan",
+      "avg_rating": 7.14,
+      "movies": 18
+    },
+    {
+      "actor": "Sachin Pilgaonkar",
+      "avg_rating": 7.14,
+      "movies": 5
+    },
+    {
+      "actor": "Ayushmann Khurrana",
+      "avg_rating": 7.06,
+      "movies": 14
+    },
+    {
+      "actor": "Rajkummar Rao",
+      "avg_rating": 7.03,
+      "movies": 11
+    },
+    {
+      "actor": "Amol Palekar",
+      "avg_rating": 7.01,
+      "movies": 14
+    },
+    {
+      "actor": "Dilip Kumar",
+      "avg_rating": 7.0,
+      "movies": 36
+    },
+    {
+      "actor": "Rajat Kapoor",
+      "avg_rating": 7.0,
+      "movies": 5
+    },
+    {
+      "actor": "Madhubala",
+      "avg_rating": 7.0,
+      "movies": 22
+    },
+    {
+      "actor": "Motilal",
+      "avg_rating": 6.94,
+      "movies": 5
+    },
+    {
+      "actor": "Girish Karnad",
+      "avg_rating": 6.9,
+      "movies": 7
+    },
+    {
+      "actor": "Guru Dutt",
+      "avg_rating": 6.9,
+      "movies": 7
+    },
+    {
+      "actor": "Madhavan",
+      "avg_rating": 6.88,
+      "movies": 6
+    },
+    {
+      "actor": "Suraiya",
+      "avg_rating": 6.88,
+      "movies": 10
+    },
+    {
+      "actor": "Raj Kapoor",
+      "avg_rating": 6.88,
+      "movies": 34
+    }
+  ],
+  "residuals": [
+    {
+      "predicted": 5.72,
+      "residual": 0.08
+    },
+    {
+      "predicted": 7.14,
+      "residual": 0.06
+    },
+    {
+      "predicted": 4.91,
+      "residual": 0.09
+    },
+    {
+      "predicted": 6.78,
+      "residual": -0.18
+    },
+    {
+      "predicted": 6.77,
+      "residual": -0.47
+    },
+    {
+      "predicted": 6.35,
+      "residual": -0.15
+    },
+    {
+      "predicted": 8.62,
+      "residual": -0.02
+    },
+    {
+      "predicted": 5.02,
+      "residual": 1.28
+    },
+    {
+      "predicted": 5.41,
+      "residual": -0.41
+    },
+    {
+      "predicted": 7.03,
+      "residual": 0.67
+    },
+    {
+      "predicted": 7.18,
+      "residual": 0.22
+    },
+    {
+      "predicted": 6.87,
+      "residual": 0.13
+    },
+    {
+      "predicted": 5.33,
+      "residual": -0.13
+    },
+    {
+      "predicted": 5.52,
+      "residual": -0.52
+    },
+    {
+      "predicted": 3.83,
+      "residual": -1.23
+    },
+    {
+      "predicted": 7.72,
+      "residual": 0.48
+    },
+    {
+      "predicted": 4.18,
+      "residual": 0.02
+    },
+    {
+      "predicted": 7.22,
+      "residual": -0.12
+    },
+    {
+      "predicted": 4.66,
+      "residual": -0.46
+    },
+    {
+      "predicted": 6.18,
+      "residual": 0.02
+    },
+    {
+      "predicted": 4.27,
+      "residual": -0.07
+    },
+    {
+      "predicted": 1.46,
+      "residual": 0.54
+    },
+    {
+      "predicted": 6.7,
+      "residual": 0.5
+    },
+    {
+      "predicted": 7.89,
+      "residual": -0.09
+    },
+    {
+      "predicted": 7.83,
+      "residual": -0.03
+    },
+    {
+      "predicted": 6.47,
+      "residual": 0.33
+    },
+    {
+      "predicted": 6.06,
+      "residual": 0.04
+    },
+    {
+      "predicted": 4.86,
+      "residual": -0.16
+    },
+    {
+      "predicted": 5.21,
+      "residual": -0.51
+    },
+    {
+      "predicted": 7.28,
+      "residual": 0.12
+    },
+    {
+      "predicted": 4.34,
+      "residual": -0.04
+    },
+    {
+      "predicted": 5.67,
+      "residual": -0.77
+    },
+    {
+      "predicted": 6.52,
+      "residual": 0.18
+    },
+    {
+      "predicted": 5.01,
+      "residual": -1.11
+    },
+    {
+      "predicted": 6.81,
+      "residual": -0.61
+    },
+    {
+      "predicted": 6.22,
+      "residual": -0.22
+    },
+    {
+      "predicted": 6.34,
+      "residual": 0.26
+    },
+    {
+      "predicted": 6.95,
+      "residual": -0.45
+    },
+    {
+      "predicted": 8.16,
+      "residual": -0.26
+    },
+    {
+      "predicted": 6.1,
+      "residual": 1.1
+    },
+    {
+      "predicted": 4.73,
+      "residual": -1.03
+    },
+    {
+      "predicted": 5.58,
+      "residual": -0.18
+    },
+    {
+      "predicted": 6.79,
+      "residual": 0.31
+    },
+    {
+      "predicted": 7.1,
+      "residual": 0.4
+    },
+    {
+      "predicted": 5.79,
+      "residual": 1.01
+    },
+    {
+      "predicted": 7.14,
+      "residual": 0.26
+    },
+    {
+      "predicted": 6.18,
+      "residual": -0.08
+    },
+    {
+      "predicted": 3.83,
+      "residual": -0.83
+    },
+    {
+      "predicted": 5.69,
+      "residual": -0.69
+    },
+    {
+      "predicted": 5.58,
+      "residual": -2.78
+    },
+    {
+      "predicted": 5.61,
+      "residual": 1.29
+    },
+    {
+      "predicted": 7.2,
+      "residual": 0.0
+    },
+    {
+      "predicted": 6.09,
+      "residual": 0.01
+    },
+    {
+      "predicted": 5.69,
+      "residual": -0.59
+    },
+    {
+      "predicted": 5.42,
+      "residual": -0.02
+    },
+    {
+      "predicted": 3.4,
+      "residual": 0.2
+    },
+    {
+      "predicted": 7.65,
+      "residual": 0.45
+    },
+    {
+      "predicted": 6.62,
+      "residual": -0.02
+    },
+    {
+      "predicted": 3.54,
+      "residual": 0.06
+    },
+    {
+      "predicted": 5.53,
+      "residual": 0.87
+    },
+    {
+      "predicted": 5.94,
+      "residual": -0.64
+    },
+    {
+      "predicted": 5.84,
+      "residual": 0.26
+    },
+    {
+      "predicted": 7.69,
+      "residual": 0.21
+    },
+    {
+      "predicted": 5.77,
+      "residual": 0.03
+    },
+    {
+      "predicted": 4.53,
+      "residual": 0.57
+    },
+    {
+      "predicted": 6.81,
+      "residual": -0.01
+    },
+    {
+      "predicted": 6.37,
+      "residual": 0.13
+    },
+    {
+      "predicted": 7.09,
+      "residual": 0.01
+    },
+    {
+      "predicted": 6.36,
+      "residual": -0.16
+    },
+    {
+      "predicted": 6.64,
+      "residual": 0.26
+    },
+    {
+      "predicted": 5.62,
+      "residual": -0.82
+    },
+    {
+      "predicted": 3.63,
+      "residual": -0.93
+    },
+    {
+      "predicted": 4.81,
+      "residual": 1.19
+    },
+    {
+      "predicted": 5.05,
+      "residual": -0.15
+    },
+    {
+      "predicted": 4.98,
+      "residual": 0.92
+    },
+    {
+      "predicted": 7.77,
+      "residual": -0.17
+    },
+    {
+      "predicted": 6.23,
+      "residual": 0.07
+    },
+    {
+      "predicted": 6.75,
+      "residual": -0.25
+    },
+    {
+      "predicted": 6.19,
+      "residual": 0.11
+    },
+    {
+      "predicted": 5.8,
+      "residual": 1.1
+    },
+    {
+      "predicted": 5.42,
+      "residual": 0.28
+    },
+    {
+      "predicted": 3.94,
+      "residual": -0.24
+    },
+    {
+      "predicted": 2.77,
+      "residual": -0.07
+    },
+    {
+      "predicted": 9.15,
+      "residual": -0.15
+    },
+    {
+      "predicted": 7.13,
+      "residual": -0.73
+    },
+    {
+      "predicted": 7.63,
+      "residual": -0.03
+    },
+    {
+      "predicted": 4.91,
+      "residual": 0.19
+    },
+    {
+      "predicted": 7.43,
+      "residual": 0.37
+    },
+    {
+      "predicted": 3.83,
+      "residual": 0.27
+    },
+    {
+      "predicted": 5.27,
+      "residual": 0.33
+    },
+    {
+      "predicted": 3.87,
+      "residual": 0.13
+    },
+    {
+      "predicted": 7.4,
+      "residual": 0.3
+    },
+    {
+      "predicted": 6.89,
+      "residual": 0.01
+    },
+    {
+      "predicted": 4.65,
+      "residual": 0.15
+    },
+    {
+      "predicted": 6.47,
+      "residual": 0.63
+    },
+    {
+      "predicted": 5.45,
+      "residual": -0.65
+    },
+    {
+      "predicted": 5.43,
+      "residual": 0.27
+    },
+    {
+      "predicted": 6.89,
+      "residual": 0.01
+    },
+    {
+      "predicted": 4.49,
+      "residual": 0.61
+    },
+    {
+      "predicted": 6.08,
+      "residual": -0.18
+    },
+    {
+      "predicted": 5.3,
+      "residual": -0.1
+    },
+    {
+      "predicted": 5.57,
+      "residual": -0.07
+    },
+    {
+      "predicted": 7.29,
+      "residual": -0.39
+    },
+    {
+      "predicted": 6.89,
+      "residual": 0.31
+    },
+    {
+      "predicted": 6.15,
+      "residual": -1.25
+    },
+    {
+      "predicted": 4.96,
+      "residual": 0.34
+    },
+    {
+      "predicted": 5.06,
+      "residual": 1.24
+    },
+    {
+      "predicted": 5.55,
+      "residual": 0.05
+    },
+    {
+      "predicted": 6.21,
+      "residual": 0.09
+    },
+    {
+      "predicted": 6.71,
+      "residual": -0.31
+    },
+    {
+      "predicted": 5.1,
+      "residual": 0.0
+    },
+    {
+      "predicted": 5.09,
+      "residual": 0.11
+    },
+    {
+      "predicted": 4.9,
+      "residual": -1.5
+    },
+    {
+      "predicted": 5.96,
+      "residual": -0.16
+    },
+    {
+      "predicted": 8.1,
+      "residual": 0.1
+    },
+    {
+      "predicted": 7.42,
+      "residual": 0.28
+    },
+    {
+      "predicted": 6.82,
+      "residual": 0.38
+    },
+    {
+      "predicted": 3.88,
+      "residual": 0.12
+    },
+    {
+      "predicted": 5.08,
+      "residual": -0.58
+    },
+    {
+      "predicted": 4.24,
+      "residual": 0.06
+    },
+    {
+      "predicted": 7.08,
+      "residual": 0.62
+    },
+    {
+      "predicted": 5.61,
+      "residual": -0.51
+    },
+    {
+      "predicted": 5.37,
+      "residual": 0.43
+    },
+    {
+      "predicted": 5.39,
+      "residual": 0.11
+    },
+    {
+      "predicted": 6.7,
+      "residual": 0.0
+    },
+    {
+      "predicted": 5.0,
+      "residual": 0.5
+    },
+    {
+      "predicted": 7.95,
+      "residual": 0.25
+    },
+    {
+      "predicted": 5.45,
+      "residual": 0.35
+    },
+    {
+      "predicted": 5.84,
+      "residual": -0.04
+    },
+    {
+      "predicted": 5.87,
+      "residual": 0.63
+    },
+    {
+      "predicted": 6.18,
+      "residual": 0.12
+    },
+    {
+      "predicted": 6.58,
+      "residual": -0.58
+    },
+    {
+      "predicted": 4.58,
+      "residual": 1.92
+    },
+    {
+      "predicted": 7.41,
+      "residual": 0.09
+    },
+    {
+      "predicted": 6.78,
+      "residual": 0.02
+    },
+    {
+      "predicted": 5.39,
+      "residual": -0.99
+    },
+    {
+      "predicted": 6.5,
+      "residual": 0.1
+    },
+    {
+      "predicted": 6.08,
+      "residual": 0.02
+    },
+    {
+      "predicted": 3.09,
+      "residual": -0.09
+    },
+    {
+      "predicted": 6.94,
+      "residual": -0.14
+    },
+    {
+      "predicted": 5.55,
+      "residual": 0.45
+    },
+    {
+      "predicted": 3.78,
+      "residual": 0.12
+    },
+    {
+      "predicted": 6.03,
+      "residual": 0.37
+    },
+    {
+      "predicted": 6.52,
+      "residual": -0.12
+    },
+    {
+      "predicted": 5.55,
+      "residual": 0.05
+    },
+    {
+      "predicted": 5.44,
+      "residual": -0.04
+    },
+    {
+      "predicted": 4.49,
+      "residual": 0.41
+    },
+    {
+      "predicted": 6.42,
+      "residual": 0.18
+    },
+    {
+      "predicted": 5.91,
+      "residual": 0.19
+    },
+    {
+      "predicted": 5.26,
+      "residual": 0.14
+    },
+    {
+      "predicted": 6.19,
+      "residual": -0.09
+    },
+    {
+      "predicted": 6.82,
+      "residual": 0.58
+    },
+    {
+      "predicted": 5.98,
+      "residual": 0.32
+    },
+    {
+      "predicted": 6.59,
+      "residual": 0.31
+    },
+    {
+      "predicted": 6.75,
+      "residual": -0.05
+    },
+    {
+      "predicted": 6.87,
+      "residual": 0.03
+    },
+    {
+      "predicted": 6.62,
+      "residual": 0.58
+    },
+    {
+      "predicted": 3.4,
+      "residual": -0.3
+    },
+    {
+      "predicted": 5.9,
+      "residual": 0.1
+    },
+    {
+      "predicted": 6.59,
+      "residual": -0.59
+    },
+    {
+      "predicted": 6.27,
+      "residual": -1.67
+    },
+    {
+      "predicted": 7.35,
+      "residual": 0.85
+    },
+    {
+      "predicted": 6.63,
+      "residual": 0.47
+    },
+    {
+      "predicted": 4.44,
+      "residual": -0.04
+    },
+    {
+      "predicted": 4.89,
+      "residual": 0.21
+    },
+    {
+      "predicted": 6.45,
+      "residual": 0.05
+    },
+    {
+      "predicted": 4.52,
+      "residual": 0.08
+    },
+    {
+      "predicted": 7.13,
+      "residual": 0.17
+    },
+    {
+      "predicted": 6.04,
+      "residual": -0.34
+    },
+    {
+      "predicted": 6.79,
+      "residual": 0.01
+    },
+    {
+      "predicted": 6.71,
+      "residual": 0.09
+    },
+    {
+      "predicted": 5.72,
+      "residual": -0.02
+    },
+    {
+      "predicted": 6.88,
+      "residual": -0.08
+    },
+    {
+      "predicted": 5.04,
+      "residual": 0.16
+    },
+    {
+      "predicted": 7.07,
+      "residual": -0.27
+    },
+    {
+      "predicted": 7.11,
+      "residual": 0.39
+    },
+    {
+      "predicted": 5.58,
+      "residual": -0.58
+    },
+    {
+      "predicted": 6.66,
+      "residual": 0.04
+    },
+    {
+      "predicted": 5.17,
+      "residual": -0.07
+    },
+    {
+      "predicted": 7.61,
+      "residual": -0.11
+    },
+    {
+      "predicted": 4.72,
+      "residual": -0.32
+    },
+    {
+      "predicted": 5.97,
+      "residual": 0.63
+    },
+    {
+      "predicted": 4.06,
+      "residual": 0.24
+    },
+    {
+      "predicted": 6.45,
+      "residual": 0.35
+    },
+    {
+      "predicted": 6.22,
+      "residual": -0.02
+    },
+    {
+      "predicted": 6.04,
+      "residual": -0.24
+    },
+    {
+      "predicted": 7.37,
+      "residual": -0.17
+    },
+    {
+      "predicted": 5.83,
+      "residual": -0.03
+    },
+    {
+      "predicted": 7.64,
+      "residual": -0.04
+    },
+    {
+      "predicted": 4.74,
+      "residual": 0.16
+    },
+    {
+      "predicted": 6.52,
+      "residual": 0.18
+    },
+    {
+      "predicted": 6.3,
+      "residual": 0.2
+    },
+    {
+      "predicted": 5.42,
+      "residual": 0.78
+    },
+    {
+      "predicted": 6.73,
+      "residual": 0.27
+    },
+    {
+      "predicted": 7.21,
+      "residual": 0.49
+    },
+    {
+      "predicted": 4.97,
+      "residual": 0.03
+    },
+    {
+      "predicted": 5.53,
+      "residual": 0.07
+    },
+    {
+      "predicted": 4.63,
+      "residual": -0.03
+    },
+    {
+      "predicted": 5.65,
+      "residual": -0.25
+    },
+    {
+      "predicted": 7.21,
+      "residual": 0.19
+    }
+  ],
+  "duration_vs_rating": [
+    {
+      "duration": 134,
+      "rating": 3.3
+    },
+    {
+      "duration": 125,
+      "rating": 5.3
+    },
+    {
+      "duration": 133,
+      "rating": 5.7
+    },
+    {
+      "duration": 126,
+      "rating": 7.2
+    },
+    {
+      "duration": 115,
+      "rating": 3.5
+    },
+    {
+      "duration": 118,
+      "rating": 7.2
+    },
+    {
+      "duration": 134,
+      "rating": 3.8
+    },
+    {
+      "duration": 167,
+      "rating": 6.9
+    },
+    {
+      "duration": 134,
+      "rating": 5.2
+    },
+    {
+      "duration": 101,
+      "rating": 7.4
+    },
+    {
+      "duration": 134,
+      "rating": 4.3
+    },
+    {
+      "duration": 170,
+      "rating": 7.2
+    },
+    {
+      "duration": 134,
+      "rating": 5.6
+    },
+    {
+      "duration": 115,
+      "rating": 3.9
+    },
+    {
+      "duration": 134,
+      "rating": 3.2
+    },
+    {
+      "duration": 153,
+      "rating": 6.4
+    },
+    {
+      "duration": 156,
+      "rating": 5.8
+    },
+    {
+      "duration": 134,
+      "rating": 6.4
+    },
+    {
+      "duration": 176,
+      "rating": 7.6
+    },
+    {
+      "duration": 134,
+      "rating": 2.9
+    },
+    {
+      "duration": 136,
+      "rating": 6.0
+    },
+    {
+      "duration": 134,
+      "rating": 5.5
+    },
+    {
+      "duration": 134,
+      "rating": 6.6
+    },
+    {
+      "duration": 134,
+      "rating": 7.2
+    },
+    {
+      "duration": 116,
+      "rating": 5.6
+    },
+    {
+      "duration": 134,
+      "rating": 5.0
+    },
+    {
+      "duration": 130,
+      "rating": 7.0
+    },
+    {
+      "duration": 193,
+      "rating": 4.6
+    },
+    {
+      "duration": 134,
+      "rating": 6.0
+    },
+    {
+      "duration": 130,
+      "rating": 4.2
+    },
+    {
+      "duration": 107,
+      "rating": 6.2
+    },
+    {
+      "duration": 134,
+      "rating": 6.0
+    },
+    {
+      "duration": 134,
+      "rating": 5.4
+    },
+    {
+      "duration": 137,
+      "rating": 6.8
+    },
+    {
+      "duration": 122,
+      "rating": 7.1
+    },
+    {
+      "duration": 128,
+      "rating": 6.6
+    },
+    {
+      "duration": 135,
+      "rating": 4.7
+    },
+    {
+      "duration": 126,
+      "rating": 6.5
+    },
+    {
+      "duration": 187,
+      "rating": 7.4
+    },
+    {
+      "duration": 134,
+      "rating": 5.8
+    },
+    {
+      "duration": 134,
+      "rating": 4.9
+    },
+    {
+      "duration": 101,
+      "rating": 6.4
+    },
+    {
+      "duration": 62,
+      "rating": 8.5
+    },
+    {
+      "duration": 89,
+      "rating": 5.6
+    },
+    {
+      "duration": 134,
+      "rating": 5.0
+    },
+    {
+      "duration": 80,
+      "rating": 7.0
+    },
+    {
+      "duration": 134,
+      "rating": 5.6
+    },
+    {
+      "duration": 135,
+      "rating": 6.8
+    },
+    {
+      "duration": 160,
+      "rating": 8.1
+    },
+    {
+      "duration": 134,
+      "rating": 7.7
+    },
+    {
+      "duration": 134,
+      "rating": 7.2
+    },
+    {
+      "duration": 134,
+      "rating": 4.3
+    },
+    {
+      "duration": 130,
+      "rating": 4.7
+    },
+    {
+      "duration": 165,
+      "rating": 6.3
+    },
+    {
+      "duration": 134,
+      "rating": 4.8
+    },
+    {
+      "duration": 139,
+      "rating": 7.0
+    },
+    {
+      "duration": 134,
+      "rating": 5.2
+    },
+    {
+      "duration": 119,
+      "rating": 5.8
+    },
+    {
+      "duration": 72,
+      "rating": 7.6
+    },
+    {
+      "duration": 150,
+      "rating": 6.4
+    },
+    {
+      "duration": 134,
+      "rating": 6.6
+    },
+    {
+      "duration": 133,
+      "rating": 7.1
+    },
+    {
+      "duration": 140,
+      "rating": 7.3
+    },
+    {
+      "duration": 134,
+      "rating": 4.8
+    },
+    {
+      "duration": 134,
+      "rating": 4.9
+    },
+    {
+      "duration": 136,
+      "rating": 3.6
+    },
+    {
+      "duration": 134,
+      "rating": 7.2
+    },
+    {
+      "duration": 134,
+      "rating": 3.0
+    },
+    {
+      "duration": 134,
+      "rating": 3.7
+    },
+    {
+      "duration": 110,
+      "rating": 6.8
+    },
+    {
+      "duration": 120,
+      "rating": 7.7
+    },
+    {
+      "duration": 180,
+      "rating": 5.7
+    },
+    {
+      "duration": 134,
+      "rating": 6.0
+    },
+    {
+      "duration": 134,
+      "rating": 4.8
+    },
+    {
+      "duration": 134,
+      "rating": 5.6
+    },
+    {
+      "duration": 138,
+      "rating": 3.1
+    },
+    {
+      "duration": 134,
+      "rating": 5.5
+    },
+    {
+      "duration": 117,
+      "rating": 5.8
+    },
+    {
+      "duration": 117,
+      "rating": 7.7
+    },
+    {
+      "duration": 134,
+      "rating": 6.0
+    },
+    {
+      "duration": 141,
+      "rating": 7.4
+    },
+    {
+      "duration": 150,
+      "rating": 6.8
+    },
+    {
+      "duration": 142,
+      "rating": 5.9
+    },
+    {
+      "duration": 132,
+      "rating": 4.6
+    },
+    {
+      "duration": 152,
+      "rating": 5.3
+    },
+    {
+      "duration": 102,
+      "rating": 5.3
+    },
+    {
+      "duration": 139,
+      "rating": 5.7
+    },
+    {
+      "duration": 134,
+      "rating": 6.5
+    },
+    {
+      "duration": 127,
+      "rating": 6.2
+    },
+    {
+      "duration": 122,
+      "rating": 7.4
+    },
+    {
+      "duration": 115,
+      "rating": 6.3
+    },
+    {
+      "duration": 153,
+      "rating": 5.1
+    },
+    {
+      "duration": 134,
+      "rating": 6.6
+    },
+    {
+      "duration": 120,
+      "rating": 4.1
+    },
+    {
+      "duration": 165,
+      "rating": 5.3
+    },
+    {
+      "duration": 116,
+      "rating": 7.6
+    },
+    {
+      "duration": 138,
+      "rating": 4.5
+    },
+    {
+      "duration": 134,
+      "rating": 6.0
+    },
+    {
+      "duration": 142,
+      "rating": 6.9
+    },
+    {
+      "duration": 145,
+      "rating": 6.3
+    },
+    {
+      "duration": 143,
+      "rating": 7.5
+    },
+    {
+      "duration": 139,
+      "rating": 6.2
+    },
+    {
+      "duration": 188,
+      "rating": 7.0
+    },
+    {
+      "duration": 139,
+      "rating": 6.5
+    },
+    {
+      "duration": 134,
+      "rating": 4.3
+    },
+    {
+      "duration": 103,
+      "rating": 6.7
+    },
+    {
+      "duration": 120,
+      "rating": 3.8
+    },
+    {
+      "duration": 110,
+      "rating": 5.6
+    },
+    {
+      "duration": 176,
+      "rating": 5.6
+    },
+    {
+      "duration": 150,
+      "rating": 5.0
+    },
+    {
+      "duration": 145,
+      "rating": 6.3
+    },
+    {
+      "duration": 119,
+      "rating": 5.6
+    },
+    {
+      "duration": 134,
+      "rating": 3.3
+    },
+    {
+      "duration": 150,
+      "rating": 5.9
+    },
+    {
+      "duration": 134,
+      "rating": 5.3
+    },
+    {
+      "duration": 123,
+      "rating": 5.8
+    },
+    {
+      "duration": 80,
+      "rating": 4.5
+    },
+    {
+      "duration": 137,
+      "rating": 6.4
+    },
+    {
+      "duration": 119,
+      "rating": 5.6
+    },
+    {
+      "duration": 168,
+      "rating": 6.1
+    },
+    {
+      "duration": 94,
+      "rating": 6.8
+    },
+    {
+      "duration": 145,
+      "rating": 5.3
+    },
+    {
+      "duration": 128,
+      "rating": 7.0
+    },
+    {
+      "duration": 168,
+      "rating": 6.3
+    },
+    {
+      "duration": 134,
+      "rating": 5.6
+    },
+    {
+      "duration": 134,
+      "rating": 4.3
+    },
+    {
+      "duration": 137,
+      "rating": 7.3
+    },
+    {
+      "duration": 118,
+      "rating": 7.2
+    },
+    {
+      "duration": 134,
+      "rating": 6.3
+    },
+    {
+      "duration": 156,
+      "rating": 4.8
+    },
+    {
+      "duration": 134,
+      "rating": 4.2
+    },
+    {
+      "duration": 145,
+      "rating": 3.5
+    },
+    {
+      "duration": 134,
+      "rating": 3.6
+    },
+    {
+      "duration": 180,
+      "rating": 6.5
+    },
+    {
+      "duration": 134,
+      "rating": 5.6
+    },
+    {
+      "duration": 134,
+      "rating": 5.7
+    },
+    {
+      "duration": 123,
+      "rating": 3.9
+    },
+    {
+      "duration": 153,
+      "rating": 5.8
+    },
+    {
+      "duration": 126,
+      "rating": 6.3
+    },
+    {
+      "duration": 116,
+      "rating": 5.4
+    },
+    {
+      "duration": 134,
+      "rating": 6.6
+    },
+    {
+      "duration": 121,
+      "rating": 3.6
+    },
+    {
+      "duration": 132,
+      "rating": 3.7
+    },
+    {
+      "duration": 134,
+      "rating": 4.8
+    },
+    {
+      "duration": 125,
+      "rating": 7.1
+    },
+    {
+      "duration": 134,
+      "rating": 6.0
+    },
+    {
+      "duration": 145,
+      "rating": 6.2
+    },
+    {
+      "duration": 115,
+      "rating": 6.3
+    },
+    {
+      "duration": 134,
+      "rating": 7.8
+    },
+    {
+      "duration": 134,
+      "rating": 3.1
+    },
+    {
+      "duration": 137,
+      "rating": 4.4
+    },
+    {
+      "duration": 119,
+      "rating": 6.9
+    },
+    {
+      "duration": 142,
+      "rating": 5.5
+    },
+    {
+      "duration": 110,
+      "rating": 5.8
+    },
+    {
+      "duration": 153,
+      "rating": 7.0
+    },
+    {
+      "duration": 134,
+      "rating": 4.7
+    },
+    {
+      "duration": 124,
+      "rating": 5.9
+    },
+    {
+      "duration": 124,
+      "rating": 6.2
+    },
+    {
+      "duration": 153,
+      "rating": 4.8
+    },
+    {
+      "duration": 195,
+      "rating": 3.6
+    },
+    {
+      "duration": 155,
+      "rating": 6.2
+    },
+    {
+      "duration": 165,
+      "rating": 8.4
+    },
+    {
+      "duration": 160,
+      "rating": 3.0
+    },
+    {
+      "duration": 135,
+      "rating": 5.3
+    },
+    {
+      "duration": 185,
+      "rating": 7.6
+    },
+    {
+      "duration": 135,
+      "rating": 3.2
+    },
+    {
+      "duration": 108,
+      "rating": 6.9
+    },
+    {
+      "duration": 134,
+      "rating": 5.7
+    },
+    {
+      "duration": 134,
+      "rating": 5.2
+    },
+    {
+      "duration": 154,
+      "rating": 6.4
+    },
+    {
+      "duration": 49,
+      "rating": 8.2
+    },
+    {
+      "duration": 139,
+      "rating": 7.1
+    },
+    {
+      "duration": 121,
+      "rating": 5.4
+    },
+    {
+      "duration": 130,
+      "rating": 6.1
+    },
+    {
+      "duration": 156,
+      "rating": 7.2
+    },
+    {
+      "duration": 134,
+      "rating": 4.9
+    },
+    {
+      "duration": 139,
+      "rating": 5.9
+    },
+    {
+      "duration": 134,
+      "rating": 7.9
+    },
+    {
+      "duration": 177,
+      "rating": 3.5
+    },
+    {
+      "duration": 134,
+      "rating": 2.5
+    },
+    {
+      "duration": 127,
+      "rating": 6.6
+    },
+    {
+      "duration": 180,
+      "rating": 3.2
+    },
+    {
+      "duration": 189,
+      "rating": 7.5
+    },
+    {
+      "duration": 60,
+      "rating": 7.3
+    },
+    {
+      "duration": 138,
+      "rating": 4.5
+    },
+    {
+      "duration": 134,
+      "rating": 7.1
+    },
+    {
+      "duration": 120,
+      "rating": 7.5
+    },
+    {
+      "duration": 134,
+      "rating": 3.6
+    },
+    {
+      "duration": 139,
+      "rating": 3.8
+    },
+    {
+      "duration": 138,
+      "rating": 4.2
+    },
+    {
+      "duration": 160,
+      "rating": 7.2
+    },
+    {
+      "duration": 158,
+      "rating": 5.1
+    },
+    {
+      "duration": 140,
+      "rating": 7.1
+    },
+    {
+      "duration": 134,
+      "rating": 2.6
+    },
+    {
+      "duration": 110,
+      "rating": 7.5
+    },
+    {
+      "duration": 134,
+      "rating": 5.1
+    },
+    {
+      "duration": 134,
+      "rating": 5.0
+    },
+    {
+      "duration": 138,
+      "rating": 6.3
+    },
+    {
+      "duration": 158,
+      "rating": 5.9
+    },
+    {
+      "duration": 137,
+      "rating": 5.9
+    },
+    {
+      "duration": 123,
+      "rating": 6.2
+    },
+    {
+      "duration": 166,
+      "rating": 3.6
+    },
+    {
+      "duration": 134,
+      "rating": 6.7
+    },
+    {
+      "duration": 153,
+      "rating": 5.4
+    },
+    {
+      "duration": 134,
+      "rating": 5.8
+    },
+    {
+      "duration": 152,
+      "rating": 7.3
+    },
+    {
+      "duration": 134,
+      "rating": 5.3
+    },
+    {
+      "duration": 139,
+      "rating": 4.7
+    },
+    {
+      "duration": 90,
+      "rating": 4.7
+    },
+    {
+      "duration": 110,
+      "rating": 5.6
+    },
+    {
+      "duration": 100,
+      "rating": 4.8
+    },
+    {
+      "duration": 107,
+      "rating": 5.4
+    },
+    {
+      "duration": 160,
+      "rating": 6.6
+    },
+    {
+      "duration": 134,
+      "rating": 6.6
+    },
+    {
+      "duration": 139,
+      "rating": 3.9
+    },
+    {
+      "duration": 134,
+      "rating": 7.3
+    },
+    {
+      "duration": 149,
+      "rating": 5.4
+    },
+    {
+      "duration": 73,
+      "rating": 6.8
+    },
+    {
+      "duration": 134,
+      "rating": 8.4
+    },
+    {
+      "duration": 162,
+      "rating": 5.5
+    },
+    {
+      "duration": 134,
+      "rating": 6.2
+    },
+    {
+      "duration": 113,
+      "rating": 7.1
+    },
+    {
+      "duration": 132,
+      "rating": 7.0
+    },
+    {
+      "duration": 122,
+      "rating": 6.8
+    },
+    {
+      "duration": 140,
+      "rating": 5.3
+    },
+    {
+      "duration": 70,
+      "rating": 6.6
+    },
+    {
+      "duration": 178,
+      "rating": 5.4
+    },
+    {
+      "duration": 180,
+      "rating": 5.7
+    },
+    {
+      "duration": 129,
+      "rating": 6.1
+    },
+    {
+      "duration": 100,
+      "rating": 7.3
+    },
+    {
+      "duration": 139,
+      "rating": 7.3
+    },
+    {
+      "duration": 153,
+      "rating": 6.8
+    },
+    {
+      "duration": 118,
+      "rating": 7.1
+    },
+    {
+      "duration": 133,
+      "rating": 6.4
+    },
+    {
+      "duration": 150,
+      "rating": 6.6
+    },
+    {
+      "duration": 134,
+      "rating": 5.5
+    },
+    {
+      "duration": 135,
+      "rating": 7.1
+    },
+    {
+      "duration": 145,
+      "rating": 6.9
+    },
+    {
+      "duration": 170,
+      "rating": 6.1
+    },
+    {
+      "duration": 134,
+      "rating": 5.7
+    },
+    {
+      "duration": 175,
+      "rating": 7.5
+    },
+    {
+      "duration": 141,
+      "rating": 6.0
+    },
+    {
+      "duration": 160,
+      "rating": 3.8
+    },
+    {
+      "duration": 134,
+      "rating": 6.3
+    },
+    {
+      "duration": 134,
+      "rating": 6.8
+    },
+    {
+      "duration": 110,
+      "rating": 8.0
+    },
+    {
+      "duration": 134,
+      "rating": 7.8
+    },
+    {
+      "duration": 123,
+      "rating": 5.2
+    },
+    {
+      "duration": 134,
+      "rating": 9.0
+    },
+    {
+      "duration": 134,
+      "rating": 4.1
+    },
+    {
+      "duration": 134,
+      "rating": 5.7
+    },
+    {
+      "duration": 134,
+      "rating": 5.3
+    },
+    {
+      "duration": 120,
+      "rating": 6.8
+    },
+    {
+      "duration": 109,
+      "rating": 6.3
+    },
+    {
+      "duration": 134,
+      "rating": 5.6
+    },
+    {
+      "duration": 104,
+      "rating": 7.2
+    },
+    {
+      "duration": 137,
+      "rating": 6.5
+    },
+    {
+      "duration": 157,
+      "rating": 6.1
+    },
+    {
+      "duration": 134,
+      "rating": 4.7
+    },
+    {
+      "duration": 128,
+      "rating": 6.1
+    },
+    {
+      "duration": 129,
+      "rating": 5.8
+    },
+    {
+      "duration": 88,
+      "rating": 7.0
+    },
+    {
+      "duration": 129,
+      "rating": 6.5
+    },
+    {
+      "duration": 116,
+      "rating": 6.9
+    },
+    {
+      "duration": 133,
+      "rating": 4.7
+    },
+    {
+      "duration": 80,
+      "rating": 7.2
+    },
+    {
+      "duration": 126,
+      "rating": 7.3
+    },
+    {
+      "duration": 112,
+      "rating": 2.8
+    },
+    {
+      "duration": 99,
+      "rating": 7.2
+    },
+    {
+      "duration": 138,
+      "rating": 6.0
+    },
+    {
+      "duration": 96,
+      "rating": 6.7
+    },
+    {
+      "duration": 94,
+      "rating": 5.1
+    },
+    {
+      "duration": 165,
+      "rating": 3.5
+    },
+    {
+      "duration": 134,
+      "rating": 6.8
+    },
+    {
+      "duration": 134,
+      "rating": 3.9
+    },
+    {
+      "duration": 170,
+      "rating": 4.8
+    },
+    {
+      "duration": 204,
+      "rating": 8.5
+    },
+    {
+      "duration": 170,
+      "rating": 6.2
+    },
+    {
+      "duration": 115,
+      "rating": 8.9
+    },
+    {
+      "duration": 146,
+      "rating": 8.4
+    },
+    {
+      "duration": 128,
+      "rating": 7.1
+    },
+    {
+      "duration": 134,
+      "rating": 3.4
+    },
+    {
+      "duration": 133,
+      "rating": 6.9
+    },
+    {
+      "duration": 141,
+      "rating": 6.8
+    },
+    {
+      "duration": 134,
+      "rating": 7.1
+    },
+    {
+      "duration": 134,
+      "rating": 5.3
+    },
+    {
+      "duration": 134,
+      "rating": 6.8
+    },
+    {
+      "duration": 134,
+      "rating": 5.4
+    },
+    {
+      "duration": 169,
+      "rating": 6.6
+    },
+    {
+      "duration": 134,
+      "rating": 6.1
+    },
+    {
+      "duration": 146,
+      "rating": 5.3
+    },
+    {
+      "duration": 118,
+      "rating": 4.8
+    },
+    {
+      "duration": 46,
+      "rating": 7.6
+    },
+    {
+      "duration": 134,
+      "rating": 2.9
+    },
+    {
+      "duration": 134,
+      "rating": 4.8
+    },
+    {
+      "duration": 123,
+      "rating": 4.6
+    },
+    {
+      "duration": 134,
+      "rating": 6.7
+    },
+    {
+      "duration": 134,
+      "rating": 7.1
+    },
+    {
+      "duration": 129,
+      "rating": 8.2
+    },
+    {
+      "duration": 160,
+      "rating": 5.9
+    },
+    {
+      "duration": 139,
+      "rating": 7.5
+    },
+    {
+      "duration": 135,
+      "rating": 6.8
+    },
+    {
+      "duration": 100,
+      "rating": 5.2
+    },
+    {
+      "duration": 150,
+      "rating": 7.7
+    },
+    {
+      "duration": 173,
+      "rating": 5.2
+    },
+    {
+      "duration": 146,
+      "rating": 8.1
+    },
+    {
+      "duration": 161,
+      "rating": 7.3
+    },
+    {
+      "duration": 103,
+      "rating": 6.1
+    },
+    {
+      "duration": 134,
+      "rating": 7.2
+    },
+    {
+      "duration": 141,
+      "rating": 6.0
+    },
+    {
+      "duration": 134,
+      "rating": 6.5
+    },
+    {
+      "duration": 134,
+      "rating": 5.5
+    },
+    {
+      "duration": 130,
+      "rating": 6.3
+    },
+    {
+      "duration": 88,
+      "rating": 8.0
+    },
+    {
+      "duration": 97,
+      "rating": 7.9
+    },
+    {
+      "duration": 146,
+      "rating": 5.1
+    },
+    {
+      "duration": 137,
+      "rating": 6.2
+    },
+    {
+      "duration": 154,
+      "rating": 4.1
+    },
+    {
+      "duration": 185,
+      "rating": 4.9
+    },
+    {
+      "duration": 134,
+      "rating": 6.4
+    },
+    {
+      "duration": 69,
+      "rating": 6.2
+    },
+    {
+      "duration": 134,
+      "rating": 6.4
+    },
+    {
+      "duration": 142,
+      "rating": 5.2
+    },
+    {
+      "duration": 160,
+      "rating": 3.2
+    },
+    {
+      "duration": 134,
+      "rating": 5.5
+    },
+    {
+      "duration": 98,
+      "rating": 6.6
+    },
+    {
+      "duration": 134,
+      "rating": 6.7
+    },
+    {
+      "duration": 147,
+      "rating": 6.5
+    },
+    {
+      "duration": 126,
+      "rating": 6.2
+    },
+    {
+      "duration": 95,
+      "rating": 6.1
+    },
+    {
+      "duration": 152,
+      "rating": 5.4
+    },
+    {
+      "duration": 120,
+      "rating": 5.6
+    },
+    {
+      "duration": 96,
+      "rating": 7.2
+    },
+    {
+      "duration": 130,
+      "rating": 8.0
+    },
+    {
+      "duration": 132,
+      "rating": 6.2
+    },
+    {
+      "duration": 130,
+      "rating": 5.8
+    },
+    {
+      "duration": 134,
+      "rating": 5.8
+    },
+    {
+      "duration": 134,
+      "rating": 6.2
+    },
+    {
+      "duration": 139,
+      "rating": 6.2
+    },
+    {
+      "duration": 159,
+      "rating": 7.2
+    },
+    {
+      "duration": 118,
+      "rating": 7.5
+    },
+    {
+      "duration": 134,
+      "rating": 6.4
+    },
+    {
+      "duration": 134,
+      "rating": 4.7
+    },
+    {
+      "duration": 122,
+      "rating": 5.0
+    },
+    {
+      "duration": 136,
+      "rating": 6.0
+    },
+    {
+      "duration": 152,
+      "rating": 5.5
+    },
+    {
+      "duration": 144,
+      "rating": 6.5
+    },
+    {
+      "duration": 134,
+      "rating": 4.0
+    },
+    {
+      "duration": 92,
+      "rating": 5.8
+    },
+    {
+      "duration": 74,
+      "rating": 8.3
+    },
+    {
+      "duration": 163,
+      "rating": 7.2
+    },
+    {
+      "duration": 128,
+      "rating": 5.7
+    },
+    {
+      "duration": 173,
+      "rating": 3.9
+    },
+    {
+      "duration": 143,
+      "rating": 6.9
+    },
+    {
+      "duration": 143,
+      "rating": 8.2
+    },
+    {
+      "duration": 139,
+      "rating": 6.9
+    },
+    {
+      "duration": 134,
+      "rating": 5.3
+    },
+    {
+      "duration": 134,
+      "rating": 4.0
+    },
+    {
+      "duration": 72,
+      "rating": 8.4
+    },
+    {
+      "duration": 102,
+      "rating": 4.5
+    },
+    {
+      "duration": 134,
+      "rating": 6.8
+    },
+    {
+      "duration": 120,
+      "rating": 6.6
+    },
+    {
+      "duration": 180,
+      "rating": 4.3
+    },
+    {
+      "duration": 106,
+      "rating": 3.3
+    },
+    {
+      "duration": 158,
+      "rating": 7.3
+    },
+    {
+      "duration": 110,
+      "rating": 5.1
+    },
+    {
+      "duration": 133,
+      "rating": 6.2
+    },
+    {
+      "duration": 123,
+      "rating": 7.8
+    },
+    {
+      "duration": 142,
+      "rating": 6.0
+    },
+    {
+      "duration": 100,
+      "rating": 2.9
+    },
+    {
+      "duration": 119,
+      "rating": 5.9
+    },
+    {
+      "duration": 145,
+      "rating": 7.0
+    },
+    {
+      "duration": 113,
+      "rating": 8.0
+    },
+    {
+      "duration": 134,
+      "rating": 4.1
+    },
+    {
+      "duration": 134,
+      "rating": 5.0
+    },
+    {
+      "duration": 118,
+      "rating": 3.4
+    },
+    {
+      "duration": 134,
+      "rating": 5.3
+    },
+    {
+      "duration": 134,
+      "rating": 4.6
+    },
+    {
+      "duration": 150,
+      "rating": 7.5
+    },
+    {
+      "duration": 170,
+      "rating": 6.0
+    },
+    {
+      "duration": 149,
+      "rating": 6.6
+    },
+    {
+      "duration": 128,
+      "rating": 7.4
+    },
+    {
+      "duration": 134,
+      "rating": 6.3
+    },
+    {
+      "duration": 134,
+      "rating": 3.4
+    },
+    {
+      "duration": 97,
+      "rating": 7.7
+    },
+    {
+      "duration": 124,
+      "rating": 6.3
+    },
+    {
+      "duration": 134,
+      "rating": 6.6
+    },
+    {
+      "duration": 134,
+      "rating": 6.0
+    },
+    {
+      "duration": 134,
+      "rating": 4.1
+    },
+    {
+      "duration": 128,
+      "rating": 7.5
+    },
+    {
+      "duration": 93,
+      "rating": 2.6
+    },
+    {
+      "duration": 134,
+      "rating": 5.8
+    },
+    {
+      "duration": 109,
+      "rating": 5.2
+    },
+    {
+      "duration": 134,
+      "rating": 6.0
+    },
+    {
+      "duration": 111,
+      "rating": 4.2
+    },
+    {
+      "duration": 155,
+      "rating": 8.5
+    },
+    {
+      "duration": 134,
+      "rating": 4.3
+    },
+    {
+      "duration": 119,
+      "rating": 4.6
+    },
+    {
+      "duration": 114,
+      "rating": 7.1
+    },
+    {
+      "duration": 148,
+      "rating": 7.5
+    },
+    {
+      "duration": 110,
+      "rating": 5.8
+    },
+    {
+      "duration": 134,
+      "rating": 5.4
+    },
+    {
+      "duration": 165,
+      "rating": 5.6
+    },
+    {
+      "duration": 49,
+      "rating": 5.9
+    },
+    {
+      "duration": 134,
+      "rating": 6.6
+    },
+    {
+      "duration": 112,
+      "rating": 6.0
+    },
+    {
+      "duration": 104,
+      "rating": 8.3
+    },
+    {
+      "duration": 146,
+      "rating": 4.4
+    },
+    {
+      "duration": 155,
+      "rating": 6.5
+    },
+    {
+      "duration": 149,
+      "rating": 4.8
+    },
+    {
+      "duration": 134,
+      "rating": 4.8
+    },
+    {
+      "duration": 134,
+      "rating": 5.6
+    },
+    {
+      "duration": 140,
+      "rating": 5.0
+    },
+    {
+      "duration": 134,
+      "rating": 8.0
+    },
+    {
+      "duration": 133,
+      "rating": 6.8
+    },
+    {
+      "duration": 152,
+      "rating": 4.6
+    },
+    {
+      "duration": 170,
+      "rating": 7.2
+    },
+    {
+      "duration": 134,
+      "rating": 5.0
+    },
+    {
+      "duration": 175,
+      "rating": 6.2
+    },
+    {
+      "duration": 148,
+      "rating": 7.1
+    },
+    {
+      "duration": 134,
+      "rating": 2.8
+    },
+    {
+      "duration": 105,
+      "rating": 4.0
+    },
+    {
+      "duration": 161,
+      "rating": 5.8
+    },
+    {
+      "duration": 134,
+      "rating": 6.1
+    },
+    {
+      "duration": 134,
+      "rating": 8.6
+    },
+    {
+      "duration": 141,
+      "rating": 3.7
+    },
+    {
+      "duration": 149,
+      "rating": 6.0
+    },
+    {
+      "duration": 136,
+      "rating": 7.3
+    },
+    {
+      "duration": 122,
+      "rating": 5.1
+    },
+    {
+      "duration": 146,
+      "rating": 6.6
+    },
+    {
+      "duration": 74,
+      "rating": 6.5
+    },
+    {
+      "duration": 134,
+      "rating": 6.6
+    },
+    {
+      "duration": 134,
+      "rating": 6.5
+    },
+    {
+      "duration": 137,
+      "rating": 4.4
+    },
+    {
+      "duration": 120,
+      "rating": 2.8
+    },
+    {
+      "duration": 145,
+      "rating": 6.2
+    },
+    {
+      "duration": 134,
+      "rating": 4.3
+    },
+    {
+      "duration": 134,
+      "rating": 8.9
+    },
+    {
+      "duration": 185,
+      "rating": 5.3
+    },
+    {
+      "duration": 240,
+      "rating": 6.6
+    },
+    {
+      "duration": 127,
+      "rating": 6.9
+    },
+    {
+      "duration": 138,
+      "rating": 6.6
+    },
+    {
+      "duration": 134,
+      "rating": 2.6
+    },
+    {
+      "duration": 113,
+      "rating": 7.3
+    },
+    {
+      "duration": 131,
+      "rating": 6.8
+    },
+    {
+      "duration": 123,
+      "rating": 5.9
+    },
+    {
+      "duration": 153,
+      "rating": 6.6
+    },
+    {
+      "duration": 50,
+      "rating": 6.1
+    },
+    {
+      "duration": 136,
+      "rating": 6.2
+    },
+    {
+      "duration": 85,
+      "rating": 6.7
+    },
+    {
+      "duration": 142,
+      "rating": 4.1
+    },
+    {
+      "duration": 134,
+      "rating": 7.2
+    },
+    {
+      "duration": 90,
+      "rating": 6.4
+    },
+    {
+      "duration": 135,
+      "rating": 6.5
+    },
+    {
+      "duration": 112,
+      "rating": 2.2
+    },
+    {
+      "duration": 119,
+      "rating": 7.1
+    },
+    {
+      "duration": 126,
+      "rating": 5.5
+    },
+    {
+      "duration": 134,
+      "rating": 3.8
+    },
+    {
+      "duration": 113,
+      "rating": 7.0
+    },
+    {
+      "duration": 108,
+      "rating": 4.9
+    },
+    {
+      "duration": 146,
+      "rating": 7.0
+    },
+    {
+      "duration": 216,
+      "rating": 7.1
+    },
+    {
+      "duration": 134,
+      "rating": 6.9
+    },
+    {
+      "duration": 134,
+      "rating": 4.4
+    },
+    {
+      "duration": 130,
+      "rating": 6.3
+    },
+    {
+      "duration": 114,
+      "rating": 6.4
+    },
+    {
+      "duration": 144,
+      "rating": 5.4
+    },
+    {
+      "duration": 135,
+      "rating": 5.7
+    },
+    {
+      "duration": 134,
+      "rating": 5.8
+    },
+    {
+      "duration": 143,
+      "rating": 7.3
+    },
+    {
+      "duration": 147,
+      "rating": 6.3
+    },
+    {
+      "duration": 218,
+      "rating": 8.5
+    },
+    {
+      "duration": 199,
+      "rating": 8.7
+    },
+    {
+      "duration": 134,
+      "rating": 3.9
+    },
+    {
+      "duration": 165,
+      "rating": 2.3
+    },
+    {
+      "duration": 150,
+      "rating": 5.7
+    },
+    {
+      "duration": 140,
+      "rating": 4.7
+    },
+    {
+      "duration": 160,
+      "rating": 4.2
+    },
+    {
+      "duration": 180,
+      "rating": 5.4
+    },
+    {
+      "duration": 146,
+      "rating": 5.3
+    },
+    {
+      "duration": 137,
+      "rating": 4.2
+    },
+    {
+      "duration": 134,
+      "rating": 5.4
+    },
+    {
+      "duration": 110,
+      "rating": 6.5
+    },
+    {
+      "duration": 165,
+      "rating": 6.5
+    },
+    {
+      "duration": 104,
+      "rating": 7.6
+    },
+    {
+      "duration": 134,
+      "rating": 4.4
+    },
+    {
+      "duration": 106,
+      "rating": 5.8
+    },
+    {
+      "duration": 140,
+      "rating": 4.6
+    },
+    {
+      "duration": 122,
+      "rating": 6.8
+    },
+    {
+      "duration": 123,
+      "rating": 4.5
+    },
+    {
+      "duration": 146,
+      "rating": 6.5
+    },
+    {
+      "duration": 134,
+      "rating": 6.8
+    },
+    {
+      "duration": 45,
+      "rating": 7.0
+    },
+    {
+      "duration": 114,
+      "rating": 6.9
+    },
+    {
+      "duration": 105,
+      "rating": 8.0
+    },
+    {
+      "duration": 85,
+      "rating": 5.6
+    },
+    {
+      "duration": 121,
+      "rating": 7.0
+    },
+    {
+      "duration": 117,
+      "rating": 3.8
+    },
+    {
+      "duration": 134,
+      "rating": 4.1
+    },
+    {
+      "duration": 134,
+      "rating": 5.8
+    }
+  ],
+  "votes_vs_rating": [
+    {
+      "votes": 6,
+      "rating": 3.3
+    },
+    {
+      "votes": 711,
+      "rating": 5.3
+    },
+    {
+      "votes": 2425,
+      "rating": 5.7
+    },
+    {
+      "votes": 242,
+      "rating": 7.2
+    },
+    {
+      "votes": 11,
+      "rating": 3.5
+    },
+    {
+      "votes": 4028,
+      "rating": 7.2
+    },
+    {
+      "votes": 5,
+      "rating": 3.8
+    },
+    {
+      "votes": 11918,
+      "rating": 6.9
+    },
+    {
+      "votes": 5,
+      "rating": 5.2
+    },
+    {
+      "votes": 2081,
+      "rating": 7.4
+    },
+    {
+      "votes": 7,
+      "rating": 4.3
+    },
+    {
+      "votes": 10264,
+      "rating": 7.2
+    },
+    {
+      "votes": 10,
+      "rating": 5.6
+    },
+    {
+      "votes": 34,
+      "rating": 3.9
+    },
+    {
+      "votes": 66,
+      "rating": 3.2
+    },
+    {
+      "votes": 170,
+      "rating": 6.4
+    },
+    {
+      "votes": 1006,
+      "rating": 5.8
+    },
+    {
+      "votes": 10,
+      "rating": 6.4
+    },
+    {
+      "votes": 85,
+      "rating": 7.6
+    },
+    {
+      "votes": 16,
+      "rating": 2.9
+    },
+    {
+      "votes": 850,
+      "rating": 6.0
+    },
+    {
+      "votes": 12,
+      "rating": 5.5
+    },
+    {
+      "votes": 41,
+      "rating": 6.6
+    },
+    {
+      "votes": 28,
+      "rating": 7.2
+    },
+    {
+      "votes": 95,
+      "rating": 5.6
+    },
+    {
+      "votes": 7,
+      "rating": 5.0
+    },
+    {
+      "votes": 196,
+      "rating": 7.0
+    },
+    {
+      "votes": 1494,
+      "rating": 4.6
+    },
+    {
+      "votes": 6,
+      "rating": 6.0
+    },
+    {
+      "votes": 5649,
+      "rating": 4.2
+    },
+    {
+      "votes": 933,
+      "rating": 6.2
+    },
+    {
+      "votes": 5,
+      "rating": 6.0
+    },
+    {
+      "votes": 73,
+      "rating": 5.4
+    },
+    {
+      "votes": 16,
+      "rating": 6.8
+    },
+    {
+      "votes": 9607,
+      "rating": 7.1
+    },
+    {
+      "votes": 23,
+      "rating": 6.6
+    },
+    {
+      "votes": 36,
+      "rating": 4.7
+    },
+    {
+      "votes": 5046,
+      "rating": 6.5
+    },
+    {
+      "votes": 2638,
+      "rating": 7.4
+    },
+    {
+      "votes": 50,
+      "rating": 5.8
+    },
+    {
+      "votes": 13,
+      "rating": 4.9
+    },
+    {
+      "votes": 70,
+      "rating": 6.4
+    },
+    {
+      "votes": 92,
+      "rating": 8.5
+    },
+    {
+      "votes": 29,
+      "rating": 5.6
+    },
+    {
+      "votes": 7,
+      "rating": 5.0
+    },
+    {
+      "votes": 27,
+      "rating": 7.0
+    },
+    {
+      "votes": 45,
+      "rating": 5.6
+    },
+    {
+      "votes": 42,
+      "rating": 6.8
+    },
+    {
+      "votes": 51354,
+      "rating": 8.1
+    },
+    {
+      "votes": 540,
+      "rating": 7.7
+    },
+    {
+      "votes": 9,
+      "rating": 7.2
+    },
+    {
+      "votes": 1840,
+      "rating": 4.3
+    },
+    {
+      "votes": 41,
+      "rating": 4.7
+    },
+    {
+      "votes": 23,
+      "rating": 6.3
+    },
+    {
+      "votes": 6,
+      "rating": 4.8
+    },
+    {
+      "votes": 9,
+      "rating": 7.0
+    },
+    {
+      "votes": 21,
+      "rating": 5.2
+    },
+    {
+      "votes": 4198,
+      "rating": 5.8
+    },
+    {
+      "votes": 43,
+      "rating": 7.6
+    },
+    {
+      "votes": 32,
+      "rating": 6.4
+    },
+    {
+      "votes": 41,
+      "rating": 6.6
+    },
+    {
+      "votes": 124,
+      "rating": 7.1
+    },
+    {
+      "votes": 26,
+      "rating": 7.3
+    },
+    {
+      "votes": 16,
+      "rating": 4.8
+    },
+    {
+      "votes": 18,
+      "rating": 4.9
+    },
+    {
+      "votes": 466,
+      "rating": 3.6
+    },
+    {
+      "votes": 6,
+      "rating": 7.2
+    },
+    {
+      "votes": 17,
+      "rating": 3.0
+    },
+    {
+      "votes": 7,
+      "rating": 3.7
+    },
+    {
+      "votes": 241,
+      "rating": 6.8
+    },
+    {
+      "votes": 14,
+      "rating": 7.7
+    },
+    {
+      "votes": 2169,
+      "rating": 5.7
+    },
+    {
+      "votes": 8,
+      "rating": 6.0
+    },
+    {
+      "votes": 55,
+      "rating": 4.8
+    },
+    {
+      "votes": 9,
+      "rating": 5.6
+    },
+    {
+      "votes": 72,
+      "rating": 3.1
+    },
+    {
+      "votes": 28,
+      "rating": 5.5
+    },
+    {
+      "votes": 439,
+      "rating": 5.8
+    },
+    {
+      "votes": 1662,
+      "rating": 7.7
+    },
+    {
+      "votes": 9,
+      "rating": 6.0
+    },
+    {
+      "votes": 29,
+      "rating": 7.4
+    },
+    {
+      "votes": 28,
+      "rating": 6.8
+    },
+    {
+      "votes": 940,
+      "rating": 5.9
+    },
+    {
+      "votes": 2839,
+      "rating": 4.6
+    },
+    {
+      "votes": 426,
+      "rating": 5.3
+    },
+    {
+      "votes": 7,
+      "rating": 5.3
+    },
+    {
+      "votes": 760,
+      "rating": 5.7
+    },
+    {
+      "votes": 144,
+      "rating": 6.5
+    },
+    {
+      "votes": 5048,
+      "rating": 6.2
+    },
+    {
+      "votes": 1570,
+      "rating": 7.4
+    },
+    {
+      "votes": 146,
+      "rating": 6.3
+    },
+    {
+      "votes": 260,
+      "rating": 5.1
+    },
+    {
+      "votes": 17,
+      "rating": 6.6
+    },
+    {
+      "votes": 1559,
+      "rating": 4.1
+    },
+    {
+      "votes": 4426,
+      "rating": 5.3
+    },
+    {
+      "votes": 1379,
+      "rating": 7.6
+    },
+    {
+      "votes": 80,
+      "rating": 4.5
+    },
+    {
+      "votes": 10,
+      "rating": 6.0
+    },
+    {
+      "votes": 117,
+      "rating": 6.9
+    },
+    {
+      "votes": 7,
+      "rating": 6.3
+    },
+    {
+      "votes": 3703,
+      "rating": 7.5
+    },
+    {
+      "votes": 91,
+      "rating": 6.2
+    },
+    {
+      "votes": 85,
+      "rating": 7.0
+    },
+    {
+      "votes": 40,
+      "rating": 6.5
+    },
+    {
+      "votes": 18,
+      "rating": 4.3
+    },
+    {
+      "votes": 17,
+      "rating": 6.7
+    },
+    {
+      "votes": 5,
+      "rating": 3.8
+    },
+    {
+      "votes": 7,
+      "rating": 5.6
+    },
+    {
+      "votes": 8,
+      "rating": 5.6
+    },
+    {
+      "votes": 20,
+      "rating": 5.0
+    },
+    {
+      "votes": 6,
+      "rating": 6.3
+    },
+    {
+      "votes": 93,
+      "rating": 5.6
+    },
+    {
+      "votes": 7,
+      "rating": 3.3
+    },
+    {
+      "votes": 503,
+      "rating": 5.9
+    },
+    {
+      "votes": 15,
+      "rating": 5.3
+    },
+    {
+      "votes": 17,
+      "rating": 5.8
+    },
+    {
+      "votes": 18,
+      "rating": 4.5
+    },
+    {
+      "votes": 14,
+      "rating": 6.4
+    },
+    {
+      "votes": 24,
+      "rating": 5.6
+    },
+    {
+      "votes": 32,
+      "rating": 6.1
+    },
+    {
+      "votes": 107,
+      "rating": 6.8
+    },
+    {
+      "votes": 13576,
+      "rating": 5.3
+    },
+    {
+      "votes": 1257,
+      "rating": 7.0
+    },
+    {
+      "votes": 2820,
+      "rating": 6.3
+    },
+    {
+      "votes": 9,
+      "rating": 5.6
+    },
+    {
+      "votes": 66,
+      "rating": 4.3
+    },
+    {
+      "votes": 719,
+      "rating": 7.3
+    },
+    {
+      "votes": 30,
+      "rating": 7.2
+    },
+    {
+      "votes": 187,
+      "rating": 6.3
+    },
+    {
+      "votes": 181,
+      "rating": 4.8
+    },
+    {
+      "votes": 183,
+      "rating": 4.2
+    },
+    {
+      "votes": 2398,
+      "rating": 3.5
+    },
+    {
+      "votes": 21,
+      "rating": 3.6
+    },
+    {
+      "votes": 13502,
+      "rating": 6.5
+    },
+    {
+      "votes": 7,
+      "rating": 5.6
+    },
+    {
+      "votes": 15,
+      "rating": 5.7
+    },
+    {
+      "votes": 80,
+      "rating": 3.9
+    },
+    {
+      "votes": 70,
+      "rating": 5.8
+    },
+    {
+      "votes": 8808,
+      "rating": 6.3
+    },
+    {
+      "votes": 26,
+      "rating": 5.4
+    },
+    {
+      "votes": 7,
+      "rating": 6.6
+    },
+    {
+      "votes": 12,
+      "rating": 3.6
+    },
+    {
+      "votes": 311,
+      "rating": 3.7
+    },
+    {
+      "votes": 19,
+      "rating": 4.8
+    },
+    {
+      "votes": 206,
+      "rating": 7.1
+    },
+    {
+      "votes": 8,
+      "rating": 6.0
+    },
+    {
+      "votes": 5227,
+      "rating": 6.2
+    },
+    {
+      "votes": 27,
+      "rating": 6.3
+    },
+    {
+      "votes": 28,
+      "rating": 7.8
+    },
+    {
+      "votes": 12,
+      "rating": 3.1
+    },
+    {
+      "votes": 28,
+      "rating": 4.4
+    },
+    {
+      "votes": 54,
+      "rating": 6.9
+    },
+    {
+      "votes": 11,
+      "rating": 5.5
+    },
+    {
+      "votes": 350,
+      "rating": 5.8
+    },
+    {
+      "votes": 5,
+      "rating": 7.0
+    },
+    {
+      "votes": 12,
+      "rating": 4.7
+    },
+    {
+      "votes": 7,
+      "rating": 5.9
+    },
+    {
+      "votes": 10,
+      "rating": 6.2
+    },
+    {
+      "votes": 1705,
+      "rating": 4.8
+    },
+    {
+      "votes": 1025,
+      "rating": 3.6
+    },
+    {
+      "votes": 174,
+      "rating": 6.2
+    },
+    {
+      "votes": 175810,
+      "rating": 8.4
+    },
+    {
+      "votes": 15817,
+      "rating": 3.0
+    },
+    {
+      "votes": 2619,
+      "rating": 5.3
+    },
+    {
+      "votes": 39573,
+      "rating": 7.6
+    },
+    {
+      "votes": 129,
+      "rating": 3.2
+    },
+    {
+      "votes": 12429,
+      "rating": 6.9
+    },
+    {
+      "votes": 6,
+      "rating": 5.7
+    },
+    {
+      "votes": 8,
+      "rating": 5.2
+    },
+    {
+      "votes": 19,
+      "rating": 6.4
+    },
+    {
+      "votes": 213,
+      "rating": 8.2
+    },
+    {
+      "votes": 382,
+      "rating": 7.1
+    },
+    {
+      "votes": 4981,
+      "rating": 5.4
+    },
+    {
+      "votes": 94,
+      "rating": 6.1
+    },
+    {
+      "votes": 73,
+      "rating": 7.2
+    },
+    {
+      "votes": 11,
+      "rating": 4.9
+    },
+    {
+      "votes": 9,
+      "rating": 5.9
+    },
+    {
+      "votes": 11,
+      "rating": 7.9
+    },
+    {
+      "votes": 21,
+      "rating": 3.5
+    },
+    {
+      "votes": 15,
+      "rating": 2.5
+    },
+    {
+      "votes": 5159,
+      "rating": 6.6
+    },
+    {
+      "votes": 344,
+      "rating": 3.2
+    },
+    {
+      "votes": 2638,
+      "rating": 7.5
+    },
+    {
+      "votes": 22,
+      "rating": 7.3
+    },
+    {
+      "votes": 738,
+      "rating": 4.5
+    },
+    {
+      "votes": 15,
+      "rating": 7.1
+    },
+    {
+      "votes": 90,
+      "rating": 7.5
+    },
+    {
+      "votes": 8,
+      "rating": 3.6
+    },
+    {
+      "votes": 24,
+      "rating": 3.8
+    },
+    {
+      "votes": 781,
+      "rating": 4.2
+    },
+    {
+      "votes": 327,
+      "rating": 7.2
+    },
+    {
+      "votes": 3238,
+      "rating": 5.1
+    },
+    {
+      "votes": 37,
+      "rating": 7.1
+    },
+    {
+      "votes": 20,
+      "rating": 2.6
+    },
+    {
+      "votes": 4637,
+      "rating": 7.5
+    },
+    {
+      "votes": 31,
+      "rating": 5.1
+    },
+    {
+      "votes": 58,
+      "rating": 5.0
+    },
+    {
+      "votes": 13,
+      "rating": 6.3
+    },
+    {
+      "votes": 65,
+      "rating": 5.9
+    },
+    {
+      "votes": 680,
+      "rating": 5.9
+    },
+    {
+      "votes": 8,
+      "rating": 6.2
+    },
+    {
+      "votes": 11873,
+      "rating": 3.6
+    },
+    {
+      "votes": 54,
+      "rating": 6.7
+    },
+    {
+      "votes": 43,
+      "rating": 5.4
+    },
+    {
+      "votes": 5,
+      "rating": 5.8
+    },
+    {
+      "votes": 55,
+      "rating": 7.3
+    },
+    {
+      "votes": 24,
+      "rating": 5.3
+    },
+    {
+      "votes": 3998,
+      "rating": 4.7
+    },
+    {
+      "votes": 2958,
+      "rating": 4.7
+    },
+    {
+      "votes": 7,
+      "rating": 5.6
+    },
+    {
+      "votes": 27,
+      "rating": 4.8
+    },
+    {
+      "votes": 9,
+      "rating": 5.4
+    },
+    {
+      "votes": 9288,
+      "rating": 6.6
+    },
+    {
+      "votes": 12,
+      "rating": 6.6
+    },
+    {
+      "votes": 554,
+      "rating": 3.9
+    },
+    {
+      "votes": 70,
+      "rating": 7.3
+    },
+    {
+      "votes": 25,
+      "rating": 5.4
+    },
+    {
+      "votes": 12,
+      "rating": 6.8
+    },
+    {
+      "votes": 74,
+      "rating": 8.4
+    },
+    {
+      "votes": 161,
+      "rating": 5.5
+    },
+    {
+      "votes": 5,
+      "rating": 6.2
+    },
+    {
+      "votes": 272,
+      "rating": 7.1
+    },
+    {
+      "votes": 1827,
+      "rating": 7.0
+    },
+    {
+      "votes": 182,
+      "rating": 6.8
+    },
+    {
+      "votes": 336,
+      "rating": 5.3
+    },
+    {
+      "votes": 10,
+      "rating": 6.6
+    },
+    {
+      "votes": 2213,
+      "rating": 5.4
+    },
+    {
+      "votes": 31,
+      "rating": 5.7
+    },
+    {
+      "votes": 526,
+      "rating": 6.1
+    },
+    {
+      "votes": 700,
+      "rating": 7.3
+    },
+    {
+      "votes": 42,
+      "rating": 7.3
+    },
+    {
+      "votes": 544,
+      "rating": 6.8
+    },
+    {
+      "votes": 488,
+      "rating": 7.1
+    },
+    {
+      "votes": 115,
+      "rating": 6.4
+    },
+    {
+      "votes": 207,
+      "rating": 6.6
+    },
+    {
+      "votes": 98,
+      "rating": 5.5
+    },
+    {
+      "votes": 789,
+      "rating": 7.1
+    },
+    {
+      "votes": 361,
+      "rating": 6.9
+    },
+    {
+      "votes": 22,
+      "rating": 6.1
+    },
+    {
+      "votes": 7,
+      "rating": 5.7
+    },
+    {
+      "votes": 550,
+      "rating": 7.5
+    },
+    {
+      "votes": 8447,
+      "rating": 6.0
+    },
+    {
+      "votes": 32,
+      "rating": 3.8
+    },
+    {
+      "votes": 7,
+      "rating": 6.3
+    },
+    {
+      "votes": 65,
+      "rating": 6.8
+    },
+    {
+      "votes": 1273,
+      "rating": 8.0
+    },
+    {
+      "votes": 23,
+      "rating": 7.8
+    },
+    {
+      "votes": 1808,
+      "rating": 5.2
+    },
+    {
+      "votes": 7,
+      "rating": 9.0
+    },
+    {
+      "votes": 76,
+      "rating": 4.1
+    },
+    {
+      "votes": 39,
+      "rating": 5.7
+    },
+    {
+      "votes": 1921,
+      "rating": 5.3
+    },
+    {
+      "votes": 685,
+      "rating": 6.8
+    },
+    {
+      "votes": 269,
+      "rating": 6.3
+    },
+    {
+      "votes": 10,
+      "rating": 5.6
+    },
+    {
+      "votes": 442,
+      "rating": 7.2
+    },
+    {
+      "votes": 86,
+      "rating": 6.5
+    },
+    {
+      "votes": 91,
+      "rating": 6.1
+    },
+    {
+      "votes": 26,
+      "rating": 4.7
+    },
+    {
+      "votes": 14,
+      "rating": 6.1
+    },
+    {
+      "votes": 68,
+      "rating": 5.8
+    },
+    {
+      "votes": 71,
+      "rating": 7.0
+    },
+    {
+      "votes": 17169,
+      "rating": 6.5
+    },
+    {
+      "votes": 11446,
+      "rating": 6.9
+    },
+    {
+      "votes": 330,
+      "rating": 4.7
+    },
+    {
+      "votes": 9,
+      "rating": 7.2
+    },
+    {
+      "votes": 6737,
+      "rating": 7.3
+    },
+    {
+      "votes": 404,
+      "rating": 2.8
+    },
+    {
+      "votes": 68,
+      "rating": 7.2
+    },
+    {
+      "votes": 14,
+      "rating": 6.0
+    },
+    {
+      "votes": 87,
+      "rating": 6.7
+    },
+    {
+      "votes": 291,
+      "rating": 5.1
+    },
+    {
+      "votes": 122,
+      "rating": 3.5
+    },
+    {
+      "votes": 281,
+      "rating": 6.8
+    },
+    {
+      "votes": 8,
+      "rating": 3.9
+    },
+    {
+      "votes": 152,
+      "rating": 4.8
+    },
+    {
+      "votes": 52,
+      "rating": 8.5
+    },
+    {
+      "votes": 6550,
+      "rating": 6.2
+    },
+    {
+      "votes": 94,
+      "rating": 8.9
+    },
+    {
+      "votes": 5823,
+      "rating": 8.4
+    },
+    {
+      "votes": 23209,
+      "rating": 7.1
+    },
+    {
+      "votes": 10,
+      "rating": 3.4
+    },
+    {
+      "votes": 75,
+      "rating": 6.9
+    },
+    {
+      "votes": 13936,
+      "rating": 6.8
+    },
+    {
+      "votes": 8,
+      "rating": 7.1
+    },
+    {
+      "votes": 31,
+      "rating": 5.3
+    },
+    {
+      "votes": 31,
+      "rating": 6.8
+    },
+    {
+      "votes": 48,
+      "rating": 5.4
+    },
+    {
+      "votes": 2620,
+      "rating": 6.6
+    },
+    {
+      "votes": 15,
+      "rating": 6.1
+    },
+    {
+      "votes": 25,
+      "rating": 5.3
+    },
+    {
+      "votes": 12,
+      "rating": 4.8
+    },
+    {
+      "votes": 8,
+      "rating": 7.6
+    },
+    {
+      "votes": 7,
+      "rating": 2.9
+    },
+    {
+      "votes": 26,
+      "rating": 4.8
+    },
+    {
+      "votes": 9,
+      "rating": 4.6
+    },
+    {
+      "votes": 41,
+      "rating": 6.7
+    },
+    {
+      "votes": 30,
+      "rating": 7.1
+    },
+    {
+      "votes": 15659,
+      "rating": 8.2
+    },
+    {
+      "votes": 506,
+      "rating": 5.9
+    },
+    {
+      "votes": 367,
+      "rating": 7.5
+    },
+    {
+      "votes": 5,
+      "rating": 6.8
+    },
+    {
+      "votes": 332,
+      "rating": 5.2
+    },
+    {
+      "votes": 25,
+      "rating": 7.7
+    },
+    {
+      "votes": 4199,
+      "rating": 5.2
+    },
+    {
+      "votes": 689,
+      "rating": 8.1
+    },
+    {
+      "votes": 326,
+      "rating": 7.3
+    },
+    {
+      "votes": 890,
+      "rating": 6.1
+    },
+    {
+      "votes": 21,
+      "rating": 7.2
+    },
+    {
+      "votes": 17,
+      "rating": 6.0
+    },
+    {
+      "votes": 20,
+      "rating": 6.5
+    },
+    {
+      "votes": 18,
+      "rating": 5.5
+    },
+    {
+      "votes": 132,
+      "rating": 6.3
+    },
+    {
+      "votes": 3895,
+      "rating": 8.0
+    },
+    {
+      "votes": 384,
+      "rating": 7.9
+    },
+    {
+      "votes": 881,
+      "rating": 5.1
+    },
+    {
+      "votes": 22,
+      "rating": 6.2
+    },
+    {
+      "votes": 8102,
+      "rating": 4.1
+    },
+    {
+      "votes": 26,
+      "rating": 4.9
+    },
+    {
+      "votes": 9,
+      "rating": 6.4
+    },
+    {
+      "votes": 5,
+      "rating": 6.2
+    },
+    {
+      "votes": 172,
+      "rating": 6.4
+    },
+    {
+      "votes": 1601,
+      "rating": 5.2
+    },
+    {
+      "votes": 100,
+      "rating": 3.2
+    },
+    {
+      "votes": 6,
+      "rating": 5.5
+    },
+    {
+      "votes": 1328,
+      "rating": 6.6
+    },
+    {
+      "votes": 68,
+      "rating": 6.7
+    },
+    {
+      "votes": 50,
+      "rating": 6.5
+    },
+    {
+      "votes": 30194,
+      "rating": 6.2
+    },
+    {
+      "votes": 25,
+      "rating": 6.1
+    },
+    {
+      "votes": 426,
+      "rating": 5.4
+    },
+    {
+      "votes": 9,
+      "rating": 5.6
+    },
+    {
+      "votes": 1968,
+      "rating": 7.2
+    },
+    {
+      "votes": 3793,
+      "rating": 8.0
+    },
+    {
+      "votes": 109,
+      "rating": 6.2
+    },
+    {
+      "votes": 4120,
+      "rating": 5.8
+    },
+    {
+      "votes": 60,
+      "rating": 5.8
+    },
+    {
+      "votes": 6,
+      "rating": 6.2
+    },
+    {
+      "votes": 115,
+      "rating": 6.2
+    },
+    {
+      "votes": 8,
+      "rating": 7.2
+    },
+    {
+      "votes": 20,
+      "rating": 7.5
+    },
+    {
+      "votes": 5,
+      "rating": 6.4
+    },
+    {
+      "votes": 13,
+      "rating": 4.7
+    },
+    {
+      "votes": 33,
+      "rating": 5.0
+    },
+    {
+      "votes": 24,
+      "rating": 6.0
+    },
+    {
+      "votes": 14,
+      "rating": 5.5
+    },
+    {
+      "votes": 6,
+      "rating": 6.5
+    },
+    {
+      "votes": 9,
+      "rating": 4.0
+    },
+    {
+      "votes": 2434,
+      "rating": 5.8
+    },
+    {
+      "votes": 6,
+      "rating": 8.3
+    },
+    {
+      "votes": 136,
+      "rating": 7.2
+    },
+    {
+      "votes": 252,
+      "rating": 5.7
+    },
+    {
+      "votes": 390,
+      "rating": 3.9
+    },
+    {
+      "votes": 23,
+      "rating": 6.9
+    },
+    {
+      "votes": 1592,
+      "rating": 8.2
+    },
+    {
+      "votes": 71,
+      "rating": 6.9
+    },
+    {
+      "votes": 35,
+      "rating": 5.3
+    },
+    {
+      "votes": 10,
+      "rating": 4.0
+    },
+    {
+      "votes": 11,
+      "rating": 8.4
+    },
+    {
+      "votes": 30,
+      "rating": 4.5
+    },
+    {
+      "votes": 24,
+      "rating": 6.8
+    },
+    {
+      "votes": 52,
+      "rating": 6.6
+    },
+    {
+      "votes": 513,
+      "rating": 4.3
+    },
+    {
+      "votes": 61,
+      "rating": 3.3
+    },
+    {
+      "votes": 39,
+      "rating": 7.3
+    },
+    {
+      "votes": 30,
+      "rating": 5.1
+    },
+    {
+      "votes": 353,
+      "rating": 6.2
+    },
+    {
+      "votes": 10,
+      "rating": 7.8
+    },
+    {
+      "votes": 101,
+      "rating": 6.0
+    },
+    {
+      "votes": 13,
+      "rating": 2.9
+    },
+    {
+      "votes": 29,
+      "rating": 5.9
+    },
+    {
+      "votes": 106,
+      "rating": 7.0
+    },
+    {
+      "votes": 8801,
+      "rating": 8.0
+    },
+    {
+      "votes": 19,
+      "rating": 4.1
+    },
+    {
+      "votes": 17,
+      "rating": 5.0
+    },
+    {
+      "votes": 124,
+      "rating": 3.4
+    },
+    {
+      "votes": 135,
+      "rating": 5.3
+    },
+    {
+      "votes": 10,
+      "rating": 4.6
+    },
+    {
+      "votes": 1272,
+      "rating": 7.5
+    },
+    {
+      "votes": 4669,
+      "rating": 6.0
+    },
+    {
+      "votes": 150,
+      "rating": 6.6
+    },
+    {
+      "votes": 3737,
+      "rating": 7.4
+    },
+    {
+      "votes": 15,
+      "rating": 6.3
+    },
+    {
+      "votes": 10,
+      "rating": 3.4
+    },
+    {
+      "votes": 40,
+      "rating": 7.7
+    },
+    {
+      "votes": 88,
+      "rating": 6.3
+    },
+    {
+      "votes": 33,
+      "rating": 6.6
+    },
+    {
+      "votes": 14,
+      "rating": 6.0
+    },
+    {
+      "votes": 8,
+      "rating": 4.1
+    },
+    {
+      "votes": 862,
+      "rating": 7.5
+    },
+    {
+      "votes": 356,
+      "rating": 2.6
+    },
+    {
+      "votes": 5,
+      "rating": 5.8
+    },
+    {
+      "votes": 133,
+      "rating": 5.2
+    },
+    {
+      "votes": 7,
+      "rating": 6.0
+    },
+    {
+      "votes": 1023,
+      "rating": 4.2
+    },
+    {
+      "votes": 6,
+      "rating": 8.5
+    },
+    {
+      "votes": 40,
+      "rating": 4.3
+    },
+    {
+      "votes": 119,
+      "rating": 4.6
+    },
+    {
+      "votes": 61,
+      "rating": 7.1
+    },
+    {
+      "votes": 17,
+      "rating": 7.5
+    },
+    {
+      "votes": 12,
+      "rating": 5.8
+    },
+    {
+      "votes": 10,
+      "rating": 5.4
+    },
+    {
+      "votes": 14,
+      "rating": 5.6
+    },
+    {
+      "votes": 17,
+      "rating": 5.9
+    },
+    {
+      "votes": 9,
+      "rating": 6.6
+    },
+    {
+      "votes": 2479,
+      "rating": 6.0
+    },
+    {
+      "votes": 47,
+      "rating": 8.3
+    },
+    {
+      "votes": 12,
+      "rating": 4.4
+    },
+    {
+      "votes": 41,
+      "rating": 6.5
+    },
+    {
+      "votes": 22,
+      "rating": 4.8
+    },
+    {
+      "votes": 36,
+      "rating": 4.8
+    },
+    {
+      "votes": 47,
+      "rating": 5.6
+    },
+    {
+      "votes": 8653,
+      "rating": 5.0
+    },
+    {
+      "votes": 83,
+      "rating": 8.0
+    },
+    {
+      "votes": 51,
+      "rating": 6.8
+    },
+    {
+      "votes": 96,
+      "rating": 4.6
+    },
+    {
+      "votes": 216,
+      "rating": 7.2
+    },
+    {
+      "votes": 6,
+      "rating": 5.0
+    },
+    {
+      "votes": 183,
+      "rating": 6.2
+    },
+    {
+      "votes": 50435,
+      "rating": 7.1
+    },
+    {
+      "votes": 5,
+      "rating": 2.8
+    },
+    {
+      "votes": 284,
+      "rating": 4.0
+    },
+    {
+      "votes": 213,
+      "rating": 5.8
+    },
+    {
+      "votes": 15,
+      "rating": 6.1
+    },
+    {
+      "votes": 5,
+      "rating": 8.6
+    },
+    {
+      "votes": 11,
+      "rating": 3.7
+    },
+    {
+      "votes": 448,
+      "rating": 6.0
+    },
+    {
+      "votes": 12118,
+      "rating": 7.3
+    },
+    {
+      "votes": 374,
+      "rating": 5.1
+    },
+    {
+      "votes": 17,
+      "rating": 6.6
+    },
+    {
+      "votes": 46,
+      "rating": 6.5
+    },
+    {
+      "votes": 21,
+      "rating": 6.6
+    },
+    {
+      "votes": 20,
+      "rating": 6.5
+    },
+    {
+      "votes": 728,
+      "rating": 4.4
+    },
+    {
+      "votes": 439,
+      "rating": 2.8
+    },
+    {
+      "votes": 46,
+      "rating": 6.2
+    },
+    {
+      "votes": 139,
+      "rating": 4.3
+    },
+    {
+      "votes": 46,
+      "rating": 8.9
+    },
+    {
+      "votes": 1720,
+      "rating": 5.3
+    },
+    {
+      "votes": 571,
+      "rating": 6.6
+    },
+    {
+      "votes": 14,
+      "rating": 6.9
+    },
+    {
+      "votes": 8,
+      "rating": 6.6
+    },
+    {
+      "votes": 13,
+      "rating": 2.6
+    },
+    {
+      "votes": 11913,
+      "rating": 7.3
+    },
+    {
+      "votes": 63,
+      "rating": 6.8
+    },
+    {
+      "votes": 580,
+      "rating": 5.9
+    },
+    {
+      "votes": 56,
+      "rating": 6.6
+    },
+    {
+      "votes": 268,
+      "rating": 6.1
+    },
+    {
+      "votes": 5,
+      "rating": 6.2
+    },
+    {
+      "votes": 77,
+      "rating": 6.7
+    },
+    {
+      "votes": 459,
+      "rating": 4.1
+    },
+    {
+      "votes": 6,
+      "rating": 7.2
+    },
+    {
+      "votes": 3764,
+      "rating": 6.4
+    },
+    {
+      "votes": 71,
+      "rating": 6.5
+    },
+    {
+      "votes": 284,
+      "rating": 2.2
+    },
+    {
+      "votes": 23,
+      "rating": 7.1
+    },
+    {
+      "votes": 51,
+      "rating": 5.5
+    },
+    {
+      "votes": 8,
+      "rating": 3.8
+    },
+    {
+      "votes": 2057,
+      "rating": 7.0
+    },
+    {
+      "votes": 273,
+      "rating": 4.9
+    },
+    {
+      "votes": 68,
+      "rating": 7.0
+    },
+    {
+      "votes": 27990,
+      "rating": 7.1
+    },
+    {
+      "votes": 79,
+      "rating": 6.9
+    },
+    {
+      "votes": 17,
+      "rating": 4.4
+    },
+    {
+      "votes": 94,
+      "rating": 6.3
+    },
+    {
+      "votes": 18,
+      "rating": 6.4
+    },
+    {
+      "votes": 27,
+      "rating": 5.4
+    },
+    {
+      "votes": 4006,
+      "rating": 5.7
+    },
+    {
+      "votes": 907,
+      "rating": 5.8
+    },
+    {
+      "votes": 343,
+      "rating": 7.3
+    },
+    {
+      "votes": 104,
+      "rating": 6.3
+    },
+    {
+      "votes": 369,
+      "rating": 8.5
+    },
+    {
+      "votes": 141,
+      "rating": 8.7
+    },
+    {
+      "votes": 7,
+      "rating": 3.9
+    },
+    {
+      "votes": 126,
+      "rating": 2.3
+    },
+    {
+      "votes": 50,
+      "rating": 5.7
+    },
+    {
+      "votes": 1229,
+      "rating": 4.7
+    },
+    {
+      "votes": 1582,
+      "rating": 4.2
+    },
+    {
+      "votes": 33,
+      "rating": 5.4
+    },
+    {
+      "votes": 45,
+      "rating": 5.3
+    },
+    {
+      "votes": 10,
+      "rating": 4.2
+    },
+    {
+      "votes": 31,
+      "rating": 5.4
+    },
+    {
+      "votes": 13,
+      "rating": 6.5
+    },
+    {
+      "votes": 17,
+      "rating": 6.5
+    },
+    {
+      "votes": 49,
+      "rating": 7.6
+    },
+    {
+      "votes": 14,
+      "rating": 4.4
+    },
+    {
+      "votes": 1344,
+      "rating": 5.8
+    },
+    {
+      "votes": 3023,
+      "rating": 4.6
+    },
+    {
+      "votes": 10,
+      "rating": 6.8
+    },
+    {
+      "votes": 301,
+      "rating": 4.5
+    },
+    {
+      "votes": 57,
+      "rating": 6.5
+    },
+    {
+      "votes": 9,
+      "rating": 6.8
+    },
+    {
+      "votes": 32,
+      "rating": 7.0
+    },
+    {
+      "votes": 17,
+      "rating": 6.9
+    },
+    {
+      "votes": 1031,
+      "rating": 8.0
+    },
+    {
+      "votes": 101,
+      "rating": 5.6
+    },
+    {
+      "votes": 49,
+      "rating": 7.0
+    },
+    {
+      "votes": 25,
+      "rating": 3.8
+    },
+    {
+      "votes": 9,
+      "rating": 4.1
+    },
+    {
+      "votes": 6,
+      "rating": 5.8
+    }
+  ],
+  "summary": {
+    "total_movies": 7919,
+    "avg_rating": 5.84,
+    "median_rating": 6.0,
+    "std_rating": 1.38,
+    "unique_genres": 23,
+    "unique_directors": 3140,
+    "unique_actors": 2552,
+    "year_range": "1917\u20132021",
+    "best_model": "Gradient Boosting",
+    "best_r2": 0.8241,
+    "best_mae": 0.382,
+    "best_rmse": 0.5719
+  },
+  "genre_counts": [
+    {
+      "genre": "Drama",
+      "count": 4924
+    },
+    {
+      "genre": "Action",
+      "count": 2358
+    },
+    {
+      "genre": "Romance",
+      "count": 1781
+    },
+    {
+      "genre": "Comedy",
+      "count": 1609
+    },
+    {
+      "genre": "Crime",
+      "count": 1111
+    },
+    {
+      "genre": "Thriller",
+      "count": 876
+    },
+    {
+      "genre": "Family",
+      "count": 663
+    },
+    {
+      "genre": "Musical",
+      "count": 498
+    },
+    {
+      "genre": "Adventure",
+      "count": 386
+    },
+    {
+      "genre": "Mystery",
+      "count": 370
+    },
+    {
+      "genre": "Horror",
+      "count": 280
+    },
+    {
+      "genre": "Fantasy",
+      "count": 205
+    },
+    {
+      "genre": "Documentary",
+      "count": 143
+    },
+    {
+      "genre": "Biography",
+      "count": 142
+    },
+    {
+      "genre": "History",
+      "count": 128
+    },
+    {
+      "genre": "Animation",
+      "count": 73
+    },
+    {
+      "genre": "Music",
+      "count": 61
+    },
+    {
+      "genre": "Sport",
+      "count": 51
+    },
+    {
+      "genre": "Sci-Fi",
+      "count": 37
+    },
+    {
+      "genre": "War",
+      "count": 34
+    },
+    {
+      "genre": "Western",
+      "count": 3
+    },
+    {
+      "genre": "News",
+      "count": 2
+    }
+  ]
+}
